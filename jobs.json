@@ -1,7 +1,712 @@
 {
-  "updated": "2026-12-21",
-  "from": "2026-11-22",
+  "updated": "2026-12-22",
+  "from": "2026-11-23",
   "jobs": [
+    {
+      "id": 1218414,
+      "title": "越南语语音数据与视频译制评测实习生",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31815",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "咨询/翻译/法律",
+      "subcategory": "翻译",
+      "category_l3": "其他语种翻译",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "越南语"
+      ],
+      "graduation_requirement": "越南语相关专业在校本科生或研究生，或具备同等越南语能力，听说读写能力优秀，能够独立理解和分析越南语原生音视频内容。",
+      "major_requirement": "越南语相关专业在校本科生或研究生，或具备同等越南语能力，听说读写能力优秀，能够独立理解和分析越南语原生音视频内容。",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "越南语能力",
+        "听说读写能力",
+        "独立理解和分析越南语原生音视频内容",
+        "标准越南语基础",
+        "越南语发音、声调、口语表达及语言自然度",
+        "越南北部、中部、南部的口音及语言表达差异",
+        "自主研究和音频对比识别主要地域口音的能力",
+        "问题分析及归纳总结能力",
+        "资料检索、原生内容研究和案例对比"
+      ],
+      "posted_at": "2026-12-21T12:03:25",
+      "first_seen_at": "2026-12-21T20:20:23.648980",
+      "last_seen_at": "2026-12-21T20:21:48.427073"
+    },
+    {
+      "id": 1219426,
+      "title": "科研助理",
+      "company": "万联证券",
+      "brand": "万联证券",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4eIKUV2o59AD1eAmTd28B4pz.jpg",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://wlzq.zhiye.com/intern/detail?jobAdId=ba0bbea3-1bf3-401a-bee2-5a0289f1fa37",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "证券/基金/期货",
+      "category_l3": "卖方分析师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": "985/财经类211或海外知名院校，经管相关专业，在读硕士。已保研的有意向进行学术研究的应届优秀本科生亦可；",
+      "major_requirement": "985/财经类211或海外知名院校，经管相关专业，在读硕士。已保研的有意向进行学术研究的应届优秀本科生亦可；",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 1000,
+      "salary_max": 2000,
+      "skills": [
+        "文字表达",
+        "逻辑分析能力"
+      ],
+      "posted_at": "2026-12-21T09:18:31",
+      "first_seen_at": "2026-12-21T22:29:11.382823",
+      "last_seen_at": "2026-12-21T22:30:43.518776"
+    },
+    {
+      "id": 1218418,
+      "title": "葡萄牙语语音数据与视频译制评测实习生",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31809",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据治理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "葡萄牙语"
+      ],
+      "graduation_requirement": "葡萄牙语相关专业在校本科生或研究生，或具备同等葡萄牙语能力，听说读写能力优秀，能够独立理解和分析葡萄牙语原生音视频内容。",
+      "major_requirement": "葡萄牙语相关专业在校本科生或研究生，或具备同等葡萄牙语能力，听说读写能力优秀，能够独立理解和分析葡萄牙语原生音视频内容。",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "葡萄牙语能力",
+        "听说读写能力",
+        "巴西葡语与欧洲葡语在发音、词汇及日常表达方面的主要差异",
+        "巴西葡语口语内容理解",
+        "语言地道程度、表达自然度及地域口音的敏感度",
+        "自主学习与研究能力",
+        "资料检索",
+        "原生内容研究",
+        "案例对比",
+        "问题分析及归纳总结能力",
+        "语言质量问题描述",
+        "评测及标注标准"
+      ],
+      "posted_at": "2026-12-21T09:05:44",
+      "first_seen_at": "2026-12-21T20:20:23.648980",
+      "last_seen_at": "2026-12-21T20:22:11.765527"
+    },
+    {
+      "id": 1218798,
+      "title": "银川分行实习生",
+      "company": "平安银行银川分行",
+      "brand": "平安银行",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://campus.pingan.com/positionDetail?positionId=cfd9ec3f270a3255b6a065f69a728dba",
+      "status": "open",
+      "cities": [
+        "银川"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "宁夏",
+          "city": "银川"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "银行",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "经济学",
+        "金融学",
+        "管理学"
+      ],
+      "graduation_requirement": "未毕业的境内外院校在校大学生。",
+      "major_requirement": "本科及以上学历，专业不限，金融学、经济学、管理学等专业或复合知识背景优先。",
+      "major_status": "unrestricted",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T08:44:36",
+      "first_seen_at": "2026-12-21T20:53:14.040452",
+      "last_seen_at": "2026-12-21T20:54:14.229266"
+    },
+    {
+      "id": 1218027,
+      "title": "业务经理（外贸）(J10626)",
+      "company": "澳柯玛",
+      "brand": "澳柯玛",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/41GKb110dDuN3iuwVT30iVDb.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://aucma.zhiye.com/campus/detail?jobAdId=80e9ac78-8e4a-4395-9276-2aaf67d0e03a",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "外贸销售",
+      "category_l3": "外贸经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "经济学类",
+        "经济与贸易类",
+        "外国语言文学类",
+        "翻译",
+        "管理科学与工程类",
+        "工商管理类",
+        "工商管理",
+        "国际商务",
+        "电子商务类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求：大学本科专业（专业类）：工商管理类、电子商务类、外国语言文学类、经济与贸易类、经济学类、管理科学与工程类、理学各专业类、工学各专业类\n硕士研究生专业（一级学科和专业学位类别）：工商管理、外国语言文学、翻译、应用经济学、理论经济学、国际商务、管理科学与工程、理学各一级学科和专业学位类别、工学各一级学科和专业学位类别\n另外，国（境）外高等学校为以上相关专业",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大学英语CET-6及以上（非英语的语言类专业需大学英语CET-4以上）",
+        "商务口语及书面沟通能力",
+        "客户开发能力",
+        "区域市场开发及规划的能力",
+        "EXCEL、WORD、PPT等常用办公软件"
+      ],
+      "posted_at": "2026-12-21T08:16:59",
+      "first_seen_at": "2026-12-21T19:45:21.557017",
+      "last_seen_at": "2026-12-21T19:46:32.141515"
+    },
+    {
+      "id": 1218420,
+      "title": "风控实习生（产运）",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31802",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "客服/运营",
+      "subcategory": "其他运营职位",
+      "category_l3": "其他运营职位",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "法学",
+        "社会学",
+        "新闻传播学类",
+        "数学类",
+        "统计学",
+        "管理学"
+      ],
+      "graduation_requirement": "学历与毕业时间：海内外在校本科及以上（研究生优先）",
+      "major_requirement": "数学、统计学、中文、新闻传播、法学、社会学、管理学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel",
+        "在线文档",
+        "数据整理",
+        "分类统计",
+        "结论呈现",
+        "业务理解",
+        "文本归纳能力",
+        "提炼共性特征",
+        "业务问题转化为可分析、可落地的治理动作",
+        "文本与话术的敏感度和归纳能力",
+        "识别变体、黑话与新型套路",
+        "书面表达能力"
+      ],
+      "posted_at": "2026-12-21T06:39:28",
+      "first_seen_at": "2026-12-21T20:20:23.648980",
+      "last_seen_at": "2026-12-21T20:21:56.341792"
+    },
+    {
+      "id": 1218422,
+      "title": "风控实习生（算法）",
+      "company": "哔哩哔哩",
+      "brand": "哔哩哔哩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4qYxCi2zMBQd2BNVnt48jDJi.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://jobs.bilibili.com/campus/positions/31800",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "人工智能",
+      "category_l3": "风控算法",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "学历与毕业时间：海内外在校研究生，数学、统计学、计算机等相关专业优先。",
+      "major_requirement": "数学、统计学、计算机等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL代码编写",
+        "Python编程",
+        "行为模型建模能力",
+        "异常检测算法与图算法相关技术",
+        "大模型（LLM）应用能力",
+        "Prompt优化",
+        "RAG",
+        "Embedding检索",
+        "LoRA/SFT",
+        "大模型API",
+        "业务理解能力",
+        "数据分析能力"
+      ],
+      "posted_at": "2026-12-21T06:28:05",
+      "first_seen_at": "2026-12-21T20:20:23.648980",
+      "last_seen_at": "2026-12-21T20:21:45.898538"
+    },
+    {
+      "id": 1217457,
+      "title": "AI隐私BP实习生 - TikTok研发",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7721642850400651525/detail",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海",
+        "杭州",
+        "广州",
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "法务",
+      "category_l3": "法务专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "法学",
+        "计算机科学与技术",
+        "信息安全"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读，计算机科学、信息安全、法学相关专业优先；",
+      "major_requirement": "本科及以上学历在读，计算机科学、信息安全、法学相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语作为工作沟通语言",
+        "听说读写能力",
+        "书面表达流畅、专业"
+      ],
+      "posted_at": "2026-12-20T22:40:54.361000",
+      "first_seen_at": "2026-12-21T19:10:16.289244",
+      "last_seen_at": "2026-12-21T20:28:45.798610"
+    },
+    {
+      "id": 1218097,
+      "title": "Commercial Leadership Program（CLP）",
+      "company": "GE HEALTHCARE",
+      "brand": "GE HEALTHCARE",
+      "company_logo_url": "https://latam.gehealthcare.com/etc.clientlibs/gehealthcare/clientlibs/clientlib-site/resources/favicons/favicon.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4051228EXTERNALENGLOBAL/Commercial-Leadership-Program-CLP",
+      "status": "open",
+      "cities": [
+        "北京",
+        "上海",
+        "广州",
+        "成都",
+        "济南",
+        "天津",
+        "长沙",
+        "南京",
+        "西安",
+        "乌鲁木齐",
+        "太原",
+        "杭州",
+        "福州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        },
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        },
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        },
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "济南"
+        },
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        },
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        },
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        },
+        {
+          "country": "CN",
+          "province": "新疆",
+          "city": "乌鲁木齐"
+        },
+        {
+          "country": "CN",
+          "province": "山西",
+          "city": "太原"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "福州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "销售",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": 1,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物医学工程",
+        "临床医学"
+      ],
+      "graduation_requirement": "2026年9月至2027年7月毕业的海内外毕业生或工作1年内的同学均可申请（可提前实习的同学优先考虑）；",
+      "major_requirement": "本科及以上学历，专业不限，临床医学、生物医学工程、医学影像专业、商科等相关专业优先；",
+      "major_status": "unrestricted",
+      "overseas_students": true,
+      "experience_level": "lt1",
+      "experience_requirement": "2026年9月至2027年7月毕业的海内外毕业生或工作1年内的同学均可申请（可提前实习的同学优先考虑）",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "医疗行业有基本的了解",
+        "沟通能力",
+        "团队协作能力",
+        "逻辑思维和分析能力",
+        "中英文表达能力"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T19:51:24.611171",
+      "last_seen_at": "2026-12-21T19:55:46.199589"
+    },
+    {
+      "id": 1217779,
+      "title": "建筑节能与能源低碳化方向",
+      "company": "北京国家建筑绿色低碳技术创新中心有限公司",
+      "brand": "北京国家建筑绿色低碳技术创新中心",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232380128565401606",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "其他技术职位",
+      "category_l3": "其他技术职位",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "建筑环境与能源应用工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "硕士及以上学历，暖通空调、建筑环境与能源应用、热能工程等相关专业；海外知名院校毕业优先",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "暖通空调、热质传递、流体力学、能源系统优化等理论基础",
+        "仿真与实验研究",
+        "数值仿真及数据分析工具"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-21T19:25:03.646825",
+      "last_seen_at": "2026-12-21T19:37:39.200070"
+    },
     {
       "id": 1215217,
       "title": "集团管培生",
@@ -32,8 +737,8 @@
         "消费/零售"
       ],
       "majors": [],
-      "graduation_requirement": "植护 2027 校园招聘｜集团管培生（BEP 植护菁英计划）\n本科及以上学历，2027 届海内外知名院校背景应届毕业生，专业不限。\n本科及以上学历，2027 届应届生，专业不限；业务、职能方向对应相关专业优先；",
-      "major_requirement": "本科及以上学历，2027 届海内外知名院校背景应届毕业生，专业不限。具备企业实习、商业项目研究经历优先。\n本科及以上学历，2027 届应届生，专业不限；业务、职能方向对应相关专业优先；",
+      "graduation_requirement": "本科及以上学历，2027 届海内外知名院校背景应届毕业生，专业不限。\n本科及以上学历，2027 届应届生，专业不限；业务、职能方向对应相关专业优先；",
+      "major_requirement": "本科及以上学历，2027 届海内外知名院校背景应届毕业生，专业不限。\n本科及以上学历，2027 届应届生，专业不限；业务、职能方向对应相关专业优先；",
       "major_status": "unrestricted",
       "overseas_students": true,
       "experience_level": "fresh",
@@ -50,16 +755,26 @@
         "数据敏感度与基础数据分析能力",
         "Excel",
         "结构化逻辑思维",
+        "复杂业务信息梳理成清晰结论与落地方案",
+        "拆解复杂任务",
+        "推动跨部门协同",
+        "AI 思维",
         "AI 工具（GPT、Gemini、DeepSeek 等）",
-        "沟通协调能力"
+        "信息检索",
+        "数据处理",
+        "分析推演",
+        "报告撰写",
+        "沟通协调能力",
+        "对齐多方需求",
+        "推进共识"
       ],
       "posted_at": "2026-12-18T08:56:59",
       "first_seen_at": "2026-12-18T19:09:43.179072",
-      "last_seen_at": "2026-12-20T19:09:34.449466"
+      "last_seen_at": "2026-12-21T21:29:09.179719"
     },
     {
       "id": 1215737,
-      "title": "量化数据实习生(另类数据与衍生指标方向)",
+      "title": "数据科学实习生(金融数据方向)",
       "company": "聚宽投资",
       "brand": "聚宽投资",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1NtZvB3YjquB1oz1gq3RATt9.ico",
@@ -116,11 +831,12 @@
         "数据建模理论",
         "业务抽象能力",
         "端到端数据链路思维",
+        "数据从同步、存储、加工到交付的完整流程",
         "业务逻辑向的质量检查规则"
       ],
       "posted_at": "2026-12-18T06:15:00",
       "first_seen_at": "2026-12-18T19:49:05.373445",
-      "last_seen_at": "2026-12-20T20:42:18.054414"
+      "last_seen_at": "2026-12-21T21:28:48.530140"
     },
     {
       "id": 1216359,
@@ -180,7 +896,7 @@
       ],
       "posted_at": "2026-12-18T05:59:11",
       "first_seen_at": "2026-12-18T21:00:45.854684",
-      "last_seen_at": "2026-12-20T20:01:18.641289"
+      "last_seen_at": "2026-12-21T20:53:14.040452"
     },
     {
       "id": 1215796,
@@ -238,7 +954,7 @@
       ],
       "posted_at": "2026-12-18T05:25:35",
       "first_seen_at": "2026-12-18T19:58:20.778566",
-      "last_seen_at": "2026-12-20T21:01:57.543617"
+      "last_seen_at": "2026-12-21T20:02:17.408771"
     },
     {
       "id": 1216568,
@@ -305,93 +1021,7 @@
       ],
       "posted_at": "2026-12-18T03:28:02",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-21T00:17:02.147250"
-    },
-    {
-      "id": 1215914,
-      "title": "Working Student, Market Management",
-      "company": "Allianz Insurance",
-      "brand": "Allianz Insurance",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/JV7gZVIflVJLCdy3iJw2p.ico",
-      "company_tags": [],
-      "url": "https://careers.allianz.com/global/en/job/AISAIPGB112201EXTERNALENGLOBAL/Working-Student-Market-Management",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": "Current undergraduate or graduate students; both local and international students are welcome (international students must obtain a work permit in advance)",
-      "major_requirement": "Majors in Business, Economics, Finance, Actuarial Science, Statistics, Law, Political Science or related fields are preferred",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "unknown",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 33000,
-      "salary_max": 33000,
-      "skills": [
-        "generative AI tool (e.g., ChatGPT)"
-      ],
-      "posted_at": "2026-12-18T01:32:11",
-      "first_seen_at": "2026-12-18T20:08:23.866585",
-      "last_seen_at": "2026-12-20T20:34:13.210709"
-    },
-    {
-      "id": 1215913,
-      "title": "2027 Winter Internship Program - ePMO Intern",
-      "company": "Allianz Insurance",
-      "brand": "Allianz Insurance",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/JV7gZVIflVJLCdy3iJw2p.ico",
-      "company_tags": [],
-      "url": "https://careers.allianz.com/global/en/job/AISAIPGB112199EXTERNALENGLOBAL/2027-Winter-Internship-Program-ePMO-Intern",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "项目管理",
-      "category_l3": "项目经理/主管",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": "Current undergraduate or graduate students; both local and international students are welcome (international students must obtain a work permit in advance)",
-      "major_requirement": "Majors in Business, Economics, Finance, Actuarial Science, Statistics, Law, Political Science or related fields are preferred",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 33000,
-      "salary_max": 33000,
-      "skills": [
-        "generative AI tool (e.g. ChatGPT)"
-      ],
-      "posted_at": "2026-12-18T01:31:22",
-      "first_seen_at": "2026-12-18T20:08:23.866585",
-      "last_seen_at": "2026-12-20T20:34:13.210709"
+      "last_seen_at": "2026-12-21T21:26:51.665763"
     },
     {
       "id": 1215331,
@@ -449,7 +1079,7 @@
       "skills": [],
       "posted_at": "2026-12-17T11:34:54",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1215203,
@@ -507,7 +1137,7 @@
       "skills": [],
       "posted_at": "2026-12-17T11:34:54",
       "first_seen_at": "2026-12-18T19:08:00.558903",
-      "last_seen_at": "2026-12-20T19:07:24.589041"
+      "last_seen_at": "2026-12-21T19:07:04.890131"
     },
     {
       "id": 1214766,
@@ -561,14 +1191,14 @@
       "skills": [],
       "posted_at": "2026-12-17T10:15:41",
       "first_seen_at": "2026-12-17T21:03:13.736621",
-      "last_seen_at": "2026-12-20T21:14:29.602569"
+      "last_seen_at": "2026-12-21T21:18:32.805195"
     },
     {
       "id": 1213246,
       "title": "市场专员（非营销）",
       "company": "南京世和基因",
       "brand": "南京世和基因",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2jn50tqeWlz1s58Q91nsTt8.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4CrgoL2uctID2JGvcJ2JCA4i.png",
       "company_tags": [
         "unicorn"
       ],
@@ -621,14 +1251,14 @@
       ],
       "posted_at": "2026-12-17T05:28:10",
       "first_seen_at": "2026-12-17T19:08:45.863396",
-      "last_seen_at": "2026-12-20T19:14:44.543535"
+      "last_seen_at": "2026-12-21T19:27:40.186490"
     },
     {
       "id": 1213320,
       "title": "3C家电行业运营实习生 - TikTok Shop",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -675,14 +1305,14 @@
       ],
       "posted_at": "2026-12-17T05:06:00.452000",
       "first_seen_at": "2026-12-17T19:11:01.081552",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1214270,
       "title": "项目实习生-产品岗(J19614)",
       "company": "中金基金",
       "brand": "中金基金",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -734,14 +1364,14 @@
       ],
       "posted_at": "2026-12-17T02:16:18",
       "first_seen_at": "2026-12-17T20:02:41.278400",
-      "last_seen_at": "2026-12-20T20:09:02.985924"
+      "last_seen_at": "2026-12-21T20:11:13.723019"
     },
     {
       "id": 1213325,
       "title": "翻译项目管理实习生 - TikTok Shop",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -789,7 +1419,7 @@
       ],
       "posted_at": "2026-12-17T01:36:43.666000",
       "first_seen_at": "2026-12-17T19:11:01.081552",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1213656,
@@ -846,7 +1476,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1213612,
@@ -903,7 +1533,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:20:44.698512",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1211473,
@@ -967,7 +1597,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-16T19:23:46.605437",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1211430,
@@ -1024,7 +1654,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-16T19:21:29.408607",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1212244,
@@ -1094,7 +1724,7 @@
       "skills": [],
       "posted_at": "2026-12-16T09:22:14",
       "first_seen_at": "2026-12-16T20:35:12.684272",
-      "last_seen_at": "2026-12-20T21:18:22.499569"
+      "last_seen_at": "2026-12-21T21:08:22.637480"
     },
     {
       "id": 1212332,
@@ -1139,7 +1769,7 @@
       "skills": [],
       "posted_at": "2026-12-16T08:35:18",
       "first_seen_at": "2026-12-16T20:40:21.089159",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1212333,
@@ -1190,72 +1820,14 @@
       ],
       "posted_at": "2026-12-16T08:34:22",
       "first_seen_at": "2026-12-16T20:40:21.089159",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
-    },
-    {
-      "id": 1216988,
-      "title": "采购助理岗位(J20914)",
-      "company": "通用技术集团国际控股有限公司",
-      "brand": "通用技术集团国际控股",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1t02qHSF8h3wsUze3BZoSU.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231679238707610907",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "采购/贸易",
-      "subcategory": "采购",
-      "category_l3": "招标专员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "金融学类",
-        "经济与贸易类",
-        "法学类",
-        "计算机类",
-        "工商管理类"
-      ],
-      "graduation_requirement": "2027届海内外应届毕业生，其中国内院校原则上须于2027年6月30日前毕业并取得毕业证和学位证，境外院校原则上须于2027年8月30日前毕业并完成教育部留学服务中心学历认证；",
-      "major_requirement": "本科及以上学历，专业方向包括经济与贸易类、金融类、法学类、工商管理类、计算机类、建设工程管理类专业；",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "外语能力",
-        "大学英语四级及以上"
-      ],
-      "posted_at": "2026-12-16T06:46:10",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1212107,
       "title": "【国际化管培生】",
       "company": "钛动科技",
       "brand": "钛动科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1FrcTP3d10uY25AThX3OvmsV.png",
       "company_tags": [
         "internet"
       ],
@@ -1306,7 +1878,7 @@
       ],
       "posted_at": "2026-12-16T06:15:23",
       "first_seen_at": "2026-12-16T20:30:20.749943",
-      "last_seen_at": "2026-12-20T22:15:45.565613"
+      "last_seen_at": "2026-12-21T20:35:24.560936"
     },
     {
       "id": 1211044,
@@ -1362,7 +1934,7 @@
       ],
       "posted_at": "2026-12-15T22:18:54",
       "first_seen_at": "2026-12-16T19:01:02.427812",
-      "last_seen_at": "2026-12-20T19:01:02.066995"
+      "last_seen_at": "2026-12-21T19:01:07.462772"
     },
     {
       "id": 1212470,
@@ -1417,7 +1989,7 @@
       ],
       "posted_at": "2026-12-15T19:33:08",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
+      "last_seen_at": "2026-12-21T21:02:23.740994"
     },
     {
       "id": 1211598,
@@ -1475,7 +2047,7 @@
       ],
       "posted_at": "2026-12-15T19:12:56.647000",
       "first_seen_at": "2026-12-16T19:33:56.499109",
-      "last_seen_at": "2026-12-20T19:33:37.019328"
+      "last_seen_at": "2026-12-21T19:36:24.029797"
     },
     {
       "id": 1211594,
@@ -1533,7 +2105,7 @@
       ],
       "posted_at": "2026-12-15T19:12:56.647000",
       "first_seen_at": "2026-12-16T19:33:41.046101",
-      "last_seen_at": "2026-12-20T19:33:17.029744"
+      "last_seen_at": "2026-12-21T19:36:02.787849"
     },
     {
       "id": 1211183,
@@ -1600,7 +2172,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:05:07.887108",
-      "last_seen_at": "2026-12-20T19:46:54.696004"
+      "last_seen_at": "2026-12-21T20:14:58.562681"
     },
     {
       "id": 1211161,
@@ -1671,7 +2243,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:05:36.553475",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1211160,
@@ -1742,7 +2314,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:05:36.553475",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1210549,
@@ -1801,7 +2373,7 @@
       ],
       "posted_at": "2026-12-15T06:25:11",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1210186,
@@ -1857,14 +2429,14 @@
       ],
       "posted_at": "2026-12-15T03:31:35",
       "first_seen_at": "2026-12-15T20:48:40.792993",
-      "last_seen_at": "2026-12-20T19:49:16.457620"
+      "last_seen_at": "2026-12-21T20:52:49.375637"
     },
     {
       "id": 1209783,
       "title": "用户触达运营实习生",
       "company": "SHEIN",
       "brand": "希音",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GaMzx1fMb1z3xXUOa3fFvEL.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2h3F0V2C189x2I7PAR4pliUt.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1907,14 +2479,14 @@
       ],
       "posted_at": "2026-12-15T03:31:35",
       "first_seen_at": "2026-12-15T20:17:07.772934",
-      "last_seen_at": "2026-12-20T21:25:26.614806"
+      "last_seen_at": "2026-12-21T20:07:01.094210"
     },
     {
       "id": 1211295,
       "title": "CapCut产品实习生 - 剪映CapCut",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -1963,7 +2535,7 @@
       ],
       "posted_at": "2026-12-15T03:12:50.809000",
       "first_seen_at": "2026-12-16T19:13:46.237439",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1210162,
@@ -2025,7 +2597,7 @@
       ],
       "posted_at": "2026-12-15T02:59:02",
       "first_seen_at": "2026-12-15T20:47:14.366969",
-      "last_seen_at": "2026-12-20T20:01:18.641289"
+      "last_seen_at": "2026-12-21T20:53:14.040452"
     },
     {
       "id": 1207746,
@@ -2082,7 +2654,7 @@
       "skills": [],
       "posted_at": "2026-12-14T11:17:59",
       "first_seen_at": "2026-12-14T21:04:41.275400",
-      "last_seen_at": "2026-12-20T20:01:18.641289"
+      "last_seen_at": "2026-12-21T20:53:14.040452"
     },
     {
       "id": 1207743,
@@ -2139,7 +2711,7 @@
       ],
       "posted_at": "2026-12-14T09:59:23",
       "first_seen_at": "2026-12-14T21:04:41.275400",
-      "last_seen_at": "2026-12-20T20:01:18.641289"
+      "last_seen_at": "2026-12-21T20:53:14.040452"
     },
     {
       "id": 1207689,
@@ -2194,7 +2766,7 @@
       "skills": [],
       "posted_at": "2026-12-14T09:28:49",
       "first_seen_at": "2026-12-14T20:58:36.327268",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1207368,
@@ -2252,7 +2824,7 @@
       ],
       "posted_at": "2026-12-14T09:24:54",
       "first_seen_at": "2026-12-14T20:26:56.787083",
-      "last_seen_at": "2026-12-20T21:54:26.963206"
+      "last_seen_at": "2026-12-21T20:19:02.614194"
     },
     {
       "id": 1207701,
@@ -2309,14 +2881,14 @@
       ],
       "posted_at": "2026-12-14T09:24:02",
       "first_seen_at": "2026-12-14T21:00:39.024118",
-      "last_seen_at": "2026-12-20T20:59:15.063504"
+      "last_seen_at": "2026-12-21T21:10:23.338547"
     },
     {
       "id": 1208011,
       "title": "党建与企业文化（南宁）",
       "company": "中国电信南宁分公司",
       "brand": "中国电信南宁分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -2367,68 +2939,7 @@
       ],
       "posted_at": "2026-12-14T08:40:27",
       "first_seen_at": "2026-12-14T21:16:40.102624",
-      "last_seen_at": "2026-12-20T20:45:06.929918"
-    },
-    {
-      "id": 1216997,
-      "title": "海外工程商务开发岗位(J20913)",
-      "company": "通用技术集团国际控股有限公司",
-      "brand": "通用技术集团国际控股",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1t02qHSF8h3wsUze3BZoSU.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231399960405345551",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "外贸销售",
-      "category_l3": "海外销售",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "经济学",
-        "英语",
-        "俄语",
-        "德语",
-        "法语",
-        "葡萄牙语",
-        "孟加拉语"
-      ],
-      "graduation_requirement": "2027届海内外应届毕业生，其中国内院校须原则上于2027年6月30日前毕业并取得毕业证和学位证，境外院校须原则上于2027年8月30日前毕业并完成教育部留学服务中心学历认证；",
-      "major_requirement": "本科及以上学历，专业方向包括经济贸易类以及俄语、法语、德语、葡萄牙语、孟加拉语以及英语等外语类专业；",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "外语能力",
-        "大学英语四级及以上",
-        "对应外语等级水平及以上"
-      ],
-      "posted_at": "2026-12-14T08:31:47",
-      "first_seen_at": "2026-12-19T20:58:22.479740",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:37:16.176642"
     },
     {
       "id": 1207856,
@@ -2491,7 +3002,7 @@
       ],
       "posted_at": "2026-12-14T08:15:09",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1207289,
@@ -2551,7 +3062,7 @@
       ],
       "posted_at": "2026-12-14T08:12:26",
       "first_seen_at": "2026-12-14T20:09:24.668929",
-      "last_seen_at": "2026-12-20T20:15:01.670221"
+      "last_seen_at": "2026-12-21T20:18:16.771138"
     },
     {
       "id": 1208088,
@@ -2603,14 +3114,14 @@
       "skills": [],
       "posted_at": "2026-12-14T06:58:21",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1206523,
       "title": "行业招运运营助理实习生 - TikTok Shop",
       "company": "字节跳动",
       "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -2667,7 +3178,7 @@
       ],
       "posted_at": "2026-12-14T04:22:15.801000",
       "first_seen_at": "2026-12-14T19:15:38.790196",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T19:10:16.289244"
     },
     {
       "id": 1207699,
@@ -2725,7 +3236,7 @@
       ],
       "posted_at": "2026-12-14T03:02:47",
       "first_seen_at": "2026-12-14T21:00:28.028542",
-      "last_seen_at": "2026-12-20T23:44:21.863793"
+      "last_seen_at": "2026-12-21T21:05:13.376455"
     },
     {
       "id": 1207796,
@@ -2784,14 +3295,14 @@
       ],
       "posted_at": "2026-12-14T02:55:31",
       "first_seen_at": "2026-12-14T21:10:22.014297",
-      "last_seen_at": "2026-12-20T21:16:46.522415"
+      "last_seen_at": "2026-12-21T21:20:46.481898"
     },
     {
       "id": 1208737,
       "title": "【27年度秋招】党群工作部专员（上海航食）",
       "company": "中国东航",
       "brand": "中国东航",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19qIFichhGK2FTKgd305OaF.png",
       "company_tags": [
         "soe",
         "listed"
@@ -2844,64 +3355,7 @@
       ],
       "posted_at": "2026-12-14T00:21:13.287000",
       "first_seen_at": "2026-12-15T19:13:16.925925",
-      "last_seen_at": "2026-12-20T20:12:23.356984"
-    },
-    {
-      "id": 1211299,
-      "title": "日用家纺行业商家运营实习生 - TikTok Shop",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7719053096012056837/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "商家运营",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
-      "major_requirement": "本科及以上学历在读，商科相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "办公软件",
-        "审美",
-        "分析与总结",
-        "电商行业",
-        "英语流利",
-        "英文读写能力"
-      ],
-      "posted_at": "2026-12-13T23:10:05.522000",
-      "first_seen_at": "2026-12-16T19:13:46.237439",
-      "last_seen_at": "2026-12-20T19:14:35.795987"
+      "last_seen_at": "2026-12-21T20:26:22.871382"
     },
     {
       "id": 1208136,
@@ -2960,7 +3414,7 @@
       ],
       "posted_at": "2026-12-13T19:44:12",
       "first_seen_at": "2026-12-14T21:24:19.764573",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
+      "last_seen_at": "2026-12-21T21:02:23.740994"
     },
     {
       "id": 1210195,
@@ -3020,7 +3474,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-15T20:49:15.301342",
-      "last_seen_at": "2026-12-20T21:18:22.979944"
+      "last_seen_at": "2026-12-21T20:51:04.877156"
     },
     {
       "id": 1205866,
@@ -3080,7 +3534,7 @@
       ],
       "posted_at": "2026-12-11T08:15:54",
       "first_seen_at": "2026-12-12T06:06:23.785885",
-      "last_seen_at": "2026-12-20T22:09:00.487826"
+      "last_seen_at": "2026-12-21T22:10:22.860750"
     },
     {
       "id": 1205852,
@@ -3138,7 +3592,7 @@
       ],
       "posted_at": "2026-12-11T06:35:21",
       "first_seen_at": "2026-12-12T04:54:58.358683",
-      "last_seen_at": "2026-12-20T22:12:53.288001"
+      "last_seen_at": "2026-12-21T22:15:20.476594"
     },
     {
       "id": 1204724,
@@ -3200,7 +3654,7 @@
       ],
       "posted_at": "2026-12-11T06:25:54",
       "first_seen_at": "2026-12-11T20:22:48.057916",
-      "last_seen_at": "2026-12-20T20:46:29.396658"
+      "last_seen_at": "2026-12-21T19:51:39.975990"
     },
     {
       "id": 1205518,
@@ -3264,14 +3718,14 @@
       "skills": [],
       "posted_at": "2026-12-11T05:30:34",
       "first_seen_at": "2026-12-11T21:30:57.407416",
-      "last_seen_at": "2026-12-20T21:16:46.522415"
+      "last_seen_at": "2026-12-21T21:20:46.481898"
     },
     {
       "id": 1204226,
       "title": "财务管理（百色）",
       "company": "中国电信百色分公司",
       "brand": "中国电信百色分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -3323,7 +3777,7 @@
       ],
       "posted_at": "2026-12-11T03:58:56",
       "first_seen_at": "2026-12-11T19:27:11.875853",
-      "last_seen_at": "2026-12-20T19:29:19.047401"
+      "last_seen_at": "2026-12-21T19:09:59.368001"
     },
     {
       "id": 1205004,
@@ -3370,14 +3824,14 @@
       ],
       "posted_at": "2026-12-11T03:45:41",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1205516,
       "title": "财务管理（河池）",
       "company": "中国电信河池分公司",
       "brand": "中国电信河池分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -3423,14 +3877,14 @@
       ],
       "posted_at": "2026-12-11T03:32:57",
       "first_seen_at": "2026-12-11T21:27:57.031606",
-      "last_seen_at": "2026-12-20T20:45:06.929918"
+      "last_seen_at": "2026-12-21T20:37:16.176642"
     },
     {
       "id": 1204230,
       "title": "电源维护（河池）",
       "company": "中国电信河池分公司",
       "brand": "中国电信河池分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -3481,7 +3935,7 @@
       ],
       "posted_at": "2026-12-11T03:30:25",
       "first_seen_at": "2026-12-11T19:27:11.875853",
-      "last_seen_at": "2026-12-20T19:29:19.047401"
+      "last_seen_at": "2026-12-21T19:09:59.368001"
     },
     {
       "id": 1203838,
@@ -3534,7 +3988,7 @@
       ],
       "posted_at": "2026-12-11T03:14:31",
       "first_seen_at": "2026-12-11T18:42:56.768382",
-      "last_seen_at": "2026-12-20T21:08:45.199494"
+      "last_seen_at": "2026-12-21T21:14:48.192936"
     },
     {
       "id": 1205259,
@@ -3595,7 +4049,7 @@
       "skills": [],
       "posted_at": "2026-12-11T02:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1205258,
@@ -3656,7 +4110,7 @@
       "skills": [],
       "posted_at": "2026-12-11T02:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1204022,
@@ -3754,50 +4208,7 @@
       ],
       "posted_at": "2026-12-10T23:09:56",
       "first_seen_at": "2026-12-11T20:08:42.498915",
-      "last_seen_at": "2026-12-20T20:34:13.210709"
-    },
-    {
-      "id": 1204684,
-      "title": "2027 Winter Internship Program - Customer Service Department Intern",
-      "company": "Allianz Insurance",
-      "brand": "Allianz Insurance",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/JV7gZVIflVJLCdy3iJw2p.ico",
-      "company_tags": [],
-      "url": "https://careers.allianz.com/global/en/job/AISAIPGB111691EXTERNALENGLOBAL/2027-Winter-Internship-Program-Customer-Service-Department-Intern",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "客服/运营",
-      "subcategory": "客服",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": "Current undergraduate or graduate students; both local and international students are welcome (international students must obtain a work permit in advance)",
-      "major_requirement": "Majors in Business, Economics, Finance, Actuarial Science, Statistics, Law, Political Science or related fields are preferred",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 33000,
-      "salary_max": 33000,
-      "skills": [
-        "generative AI tool (e.g. ChatGPT)"
-      ],
-      "posted_at": "2026-12-10T23:09:20",
-      "first_seen_at": "2026-12-11T20:08:42.498915",
-      "last_seen_at": "2026-12-20T20:34:13.210709"
+      "last_seen_at": "2026-12-21T20:04:47.039444"
     },
     {
       "id": 1204799,
@@ -3850,7 +4261,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:31:35.981442",
-      "last_seen_at": "2026-12-20T20:18:06.662565"
+      "last_seen_at": "2026-12-21T20:29:28.253932"
     },
     {
       "id": 1203666,
@@ -3904,7 +4315,7 @@
       "skills": [],
       "posted_at": "2026-12-10T07:47:06",
       "first_seen_at": "2026-12-11T14:42:56.506742",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1203425,
@@ -3989,14 +4400,14 @@
       ],
       "posted_at": "2026-12-10T05:09:19",
       "first_seen_at": "2026-12-11T07:19:01.596984",
-      "last_seen_at": "2026-12-20T22:12:59.899967"
+      "last_seen_at": "2026-12-21T22:14:20.592982"
     },
     {
       "id": 1203640,
       "title": "项目实习生-战客协同岗(J20009)",
       "company": "中金公司",
       "brand": "中金公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -4044,7 +4455,7 @@
       ],
       "posted_at": "2026-12-10T02:46:35",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-20T20:09:02.985924"
+      "last_seen_at": "2026-12-21T20:11:13.723019"
     },
     {
       "id": 1202116,
@@ -4111,7 +4522,7 @@
       ],
       "posted_at": "2026-12-10T01:47:18.386000",
       "first_seen_at": "2026-12-10T19:50:38.067333",
-      "last_seen_at": "2026-12-20T19:33:17.029744"
+      "last_seen_at": "2026-12-21T19:36:02.787849"
     },
     {
       "id": 1202115,
@@ -4176,7 +4587,7 @@
       ],
       "posted_at": "2026-12-10T01:20:21.780000",
       "first_seen_at": "2026-12-10T19:50:34.902786",
-      "last_seen_at": "2026-12-20T19:33:12.831704"
+      "last_seen_at": "2026-12-21T19:35:58.357158"
     },
     {
       "id": 1203801,
@@ -4225,7 +4636,7 @@
       ],
       "posted_at": "2026-12-10T00:38:33",
       "first_seen_at": "2026-12-11T17:42:57.532391",
-      "last_seen_at": "2026-12-20T20:50:23.793301"
+      "last_seen_at": "2026-12-21T20:52:22.211095"
     },
     {
       "id": 1205519,
@@ -4280,50 +4691,7 @@
       ],
       "posted_at": "2026-12-10T00:33:41",
       "first_seen_at": "2026-12-11T21:30:57.407416",
-      "last_seen_at": "2026-12-20T21:16:46.522415"
-    },
-    {
-      "id": 1202190,
-      "title": "2027 Winter Internship Program - Finance Function Intern",
-      "company": "Allianz Insurance",
-      "brand": "Allianz Insurance",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/JV7gZVIflVJLCdy3iJw2p.ico",
-      "company_tags": [],
-      "url": "https://careers.allianz.com/global/en/job/AISAIPGB111596EXTERNALENGLOBAL/2027-Winter-Internship-Program-Finance-Function-Intern",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "保险",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "经济学"
-      ],
-      "graduation_requirement": "Current undergraduate or graduate students; both local and international students are welcome (international students must obtain a work permit in advance)",
-      "major_requirement": "Majors in Business, Economics, Finance, Actuarial Science, Statistics, Law, Political Science or related fields are preferred",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 33000,
-      "salary_max": 33000,
-      "skills": [
-        "generative AI tool (e.g. ChatGPT)"
-      ],
-      "posted_at": "2026-12-09T21:37:32",
-      "first_seen_at": "2026-12-10T20:06:11.917647",
-      "last_seen_at": "2026-12-20T20:34:13.210709"
+      "last_seen_at": "2026-12-21T21:20:46.481898"
     },
     {
       "id": 1203062,
@@ -4382,14 +4750,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:30:57.927676",
-      "last_seen_at": "2026-12-20T21:24:23.278178"
+      "last_seen_at": "2026-12-21T20:44:42.558386"
     },
     {
       "id": 1202766,
       "title": "培训生（营销岗不限专业）| 中信证券天津分公司2027年校园招聘",
       "company": "中信证券股份有限公司天津分公司",
       "brand": "中信证券股份有限公司天津分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/35F6rh2MGKNJ1h0oVJ1HHYVk.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3UyKqY2EFw0N1sA4bB1hGVvt.png",
       "company_tags": [
         "listed"
       ],
@@ -4436,14 +4804,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1201919,
       "title": "工程设计岗（工艺设计）——工程设计研究院",
       "company": "中建安装集团有限公司",
       "brand": "中建安装集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [
         "listed"
       ],
@@ -4491,14 +4859,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1201918,
       "title": "工程设计岗（暖通设计）——工程设计研究院",
       "company": "中建安装集团有限公司",
       "brand": "中建安装集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [
         "listed"
       ],
@@ -4546,14 +4914,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1201917,
       "title": "工程设计岗（设备设计）——工程设计研究院",
       "company": "中建安装集团有限公司",
       "brand": "中建安装集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [
         "listed"
       ],
@@ -4603,7 +4971,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:26:25.518550",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:19:40.928312"
     },
     {
       "id": 1201776,
@@ -4659,14 +5027,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:03:37.848001",
-      "last_seen_at": "2026-12-20T19:03:37.091444"
+      "last_seen_at": "2026-12-21T19:03:44.703679"
     },
     {
       "id": 1201661,
       "title": "工程设计岗（工艺设计）——工程设计研究院",
       "company": "中建安装集团有限公司",
       "brand": "中建安装集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230778462380491912",
       "status": "open",
@@ -4713,14 +5081,14 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:08:11.453172",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1201660,
       "title": "工程设计岗（暖通设计）——工程设计研究院",
       "company": "中建安装集团有限公司",
       "brand": "中建安装集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1a2U7O2f5R4D2udwwr26o22G.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=230778567254869128",
       "status": "open",
@@ -4766,7 +5134,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T19:08:11.453172",
-      "last_seen_at": "2026-12-20T19:07:55.230045"
+      "last_seen_at": "2026-12-21T19:06:44.071405"
     },
     {
       "id": 1210920,
@@ -4817,7 +5185,7 @@
       "skills": [],
       "posted_at": "2026-12-09T09:15:02",
       "first_seen_at": "2026-12-15T22:24:44.233959",
-      "last_seen_at": "2026-12-20T22:20:26.882780"
+      "last_seen_at": "2026-12-21T22:20:43.448812"
     },
     {
       "id": 1199287,
@@ -4888,14 +5256,14 @@
       ],
       "posted_at": "2026-12-09T08:31:26",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-20T19:22:02.612508"
+      "last_seen_at": "2026-12-21T19:22:42.887766"
     },
     {
       "id": 1199230,
       "title": "商企-项目管理实习生",
       "company": "东风汽车集团股份有限公司奕派汽车科技分公司",
       "brand": "东风汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Kkc6Q1UHNJF2R5Eqq3lmL8b.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GVlc543vl2u1yFDaS3te0Xc.png",
       "company_tags": [
         "listed"
       ],
@@ -4934,14 +5302,14 @@
       "skills": [],
       "posted_at": "2026-12-09T08:03:53",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-20T20:06:30.010830"
+      "last_seen_at": "2026-12-21T19:28:40.700407"
     },
     {
       "id": 1199231,
       "title": "商企-法规认证实习生",
       "company": "东风汽车集团股份有限公司奕派汽车科技分公司",
       "brand": "东风汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Kkc6Q1UHNJF2R5Eqq3lmL8b.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GVlc543vl2u1yFDaS3te0Xc.png",
       "company_tags": [
         "listed"
       ],
@@ -4980,14 +5348,14 @@
       "skills": [],
       "posted_at": "2026-12-09T08:01:13",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-20T20:06:30.010830"
+      "last_seen_at": "2026-12-21T19:28:40.700407"
     },
     {
       "id": 1199232,
       "title": "商企-海外市场研究实习生",
       "company": "东风汽车集团股份有限公司奕派汽车科技分公司",
       "brand": "东风汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Kkc6Q1UHNJF2R5Eqq3lmL8b.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GVlc543vl2u1yFDaS3te0Xc.png",
       "company_tags": [
         "listed"
       ],
@@ -5027,14 +5395,14 @@
       "skills": [],
       "posted_at": "2026-12-09T07:57:59",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-20T20:06:30.010830"
+      "last_seen_at": "2026-12-21T19:28:40.700407"
     },
     {
       "id": 1199233,
       "title": "研发-电动开发实习生",
       "company": "东风汽车集团股份有限公司奕派汽车科技分公司",
       "brand": "东风汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Kkc6Q1UHNJF2R5Eqq3lmL8b.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GVlc543vl2u1yFDaS3te0Xc.png",
       "company_tags": [
         "listed"
       ],
@@ -5074,14 +5442,14 @@
       "skills": [],
       "posted_at": "2026-12-09T07:55:31",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-20T20:06:30.010830"
+      "last_seen_at": "2026-12-21T19:28:40.700407"
     },
     {
       "id": 1199234,
       "title": "研发-整车开发实习生",
       "company": "东风汽车集团股份有限公司奕派汽车科技分公司",
       "brand": "东风汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Kkc6Q1UHNJF2R5Eqq3lmL8b.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GVlc543vl2u1yFDaS3te0Xc.png",
       "company_tags": [
         "listed"
       ],
@@ -5120,7 +5488,7 @@
       "skills": [],
       "posted_at": "2026-12-09T07:52:30",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-20T20:06:30.010830"
+      "last_seen_at": "2026-12-21T19:28:40.700407"
     },
     {
       "id": 1199439,
@@ -5182,7 +5550,7 @@
       ],
       "posted_at": "2026-12-09T06:54:40",
       "first_seen_at": "2026-12-09T19:33:09.400678",
-      "last_seen_at": "2026-12-20T22:25:12.869017"
+      "last_seen_at": "2026-12-21T22:26:45.866522"
     },
     {
       "id": 1200644,
@@ -5233,7 +5601,7 @@
       "skills": [],
       "posted_at": "2026-12-09T05:48:22",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-20T20:04:51.965066"
+      "last_seen_at": "2026-12-21T20:07:00.722698"
     },
     {
       "id": 1200643,
@@ -5288,7 +5656,7 @@
       ],
       "posted_at": "2026-12-09T05:48:22",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-20T20:04:51.965066"
+      "last_seen_at": "2026-12-21T20:07:00.722698"
     },
     {
       "id": 1200650,
@@ -5344,7 +5712,7 @@
       ],
       "posted_at": "2026-12-09T05:47:41",
       "first_seen_at": "2026-12-09T20:52:41.377991",
-      "last_seen_at": "2026-12-20T20:04:51.965066"
+      "last_seen_at": "2026-12-21T20:07:00.722698"
     },
     {
       "id": 1201141,
@@ -5396,7 +5764,7 @@
       "skills": [],
       "posted_at": "2026-12-09T01:39:30",
       "first_seen_at": "2026-12-09T21:29:17.525833",
-      "last_seen_at": "2026-12-20T20:51:08.658422"
+      "last_seen_at": "2026-12-21T20:53:08.756352"
     },
     {
       "id": 1200864,
@@ -5449,7 +5817,7 @@
       ],
       "posted_at": "2026-12-09T01:04:06",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1200891,
@@ -5510,7 +5878,67 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
+    },
+    {
+      "id": 1200053,
+      "title": "运营管理中台-采购行政实习生（J107878）",
+      "company": "百度",
+      "brand": "百度",
+      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://talent.baidu.com/jobs/detail/INTERN/9894914e-45ce-48ca-9c5a-0cf29904591d",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "招聘",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "统计学",
+        "计算机类",
+        "管理学",
+        "人力资源管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，人力资源、管理学、统计学、计算机等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel函数与数据分析工具",
+        "数据敏感度与逻辑表达能力",
+        "常见AI工具（如ChatGPT、Claude等）",
+        "Prompts"
+      ],
+      "posted_at": "2026-12-08T16:00:00",
+      "first_seen_at": "2026-12-09T20:15:57.880960",
+      "last_seen_at": "2026-12-21T21:39:20.955723"
     },
     {
       "id": 1200004,
@@ -5569,7 +5997,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:10:52.148500",
-      "last_seen_at": "2026-12-20T19:51:18.715112"
+      "last_seen_at": "2026-12-21T20:28:46.182071"
     },
     {
       "id": 1199944,
@@ -5702,7 +6130,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:01:20.832404",
-      "last_seen_at": "2026-12-20T20:21:09.378931"
+      "last_seen_at": "2026-12-21T19:51:24.611171"
     },
     {
       "id": 1199465,
@@ -5766,7 +6194,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:34:53.788918",
-      "last_seen_at": "2026-12-20T19:24:55.409621"
+      "last_seen_at": "2026-12-21T19:25:03.646825"
     },
     {
       "id": 1199304,
@@ -5816,7 +6244,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:30:36.370673",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1199263,
@@ -5865,7 +6293,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:29:12.312644",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1198776,
@@ -5923,7 +6351,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:05:22.289758",
-      "last_seen_at": "2026-12-20T19:07:13.991337"
+      "last_seen_at": "2026-12-21T19:06:03.131071"
     },
     {
       "id": 1198769,
@@ -5977,7 +6405,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:04:52.741196",
-      "last_seen_at": "2026-12-20T19:06:28.451678"
+      "last_seen_at": "2026-12-21T19:05:08.707749"
     },
     {
       "id": 1198094,
@@ -6050,7 +6478,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1198093,
@@ -6123,7 +6551,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1198092,
@@ -6196,7 +6624,7 @@
       "skills": [],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-08T20:31:27.145959",
-      "last_seen_at": "2026-12-20T21:04:27.500563"
+      "last_seen_at": "2026-12-21T20:56:22.838487"
     },
     {
       "id": 1196621,
@@ -6245,7 +6673,7 @@
       ],
       "posted_at": "2026-12-08T09:53:51",
       "first_seen_at": "2026-12-08T19:13:56.382827",
-      "last_seen_at": "2026-12-20T20:52:28.441744"
+      "last_seen_at": "2026-12-21T19:55:03.511730"
     },
     {
       "id": 1199296,
@@ -6319,7 +6747,7 @@
       ],
       "posted_at": "2026-12-08T09:31:56",
       "first_seen_at": "2026-12-09T19:29:43.275539",
-      "last_seen_at": "2026-12-20T19:22:02.612508"
+      "last_seen_at": "2026-12-21T19:22:42.887766"
     },
     {
       "id": 1197594,
@@ -6403,7 +6831,7 @@
       ],
       "posted_at": "2026-12-08T07:14:53",
       "first_seen_at": "2026-12-08T20:07:52.661020",
-      "last_seen_at": "2026-12-20T21:54:26.963206"
+      "last_seen_at": "2026-12-21T20:19:02.614194"
     },
     {
       "id": 1197633,
@@ -6462,7 +6890,7 @@
       ],
       "posted_at": "2026-12-08T03:25:44",
       "first_seen_at": "2026-12-08T20:10:56.828455",
-      "last_seen_at": "2026-12-20T21:36:22.330602"
+      "last_seen_at": "2026-12-21T21:43:02.655408"
     },
     {
       "id": 1200066,
@@ -6532,7 +6960,7 @@
       ],
       "posted_at": "2026-12-08T03:14:56",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-20T20:42:18.054414"
+      "last_seen_at": "2026-12-21T19:49:08.136545"
     },
     {
       "id": 1200065,
@@ -6597,7 +7025,7 @@
       ],
       "posted_at": "2026-12-08T03:13:03",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-20T20:42:18.054414"
+      "last_seen_at": "2026-12-21T19:49:08.136545"
     },
     {
       "id": 1200063,
@@ -6664,7 +7092,7 @@
       ],
       "posted_at": "2026-12-08T02:57:22",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-20T20:42:18.054414"
+      "last_seen_at": "2026-12-21T19:49:08.136545"
     },
     {
       "id": 1200064,
@@ -6732,14 +7160,14 @@
       ],
       "posted_at": "2026-12-08T02:54:41",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-20T20:42:18.054414"
+      "last_seen_at": "2026-12-21T19:49:08.136545"
     },
     {
       "id": 1198652,
       "title": "综合法务（玉林）",
       "company": "中国电信玉林分公司",
       "brand": "中国电信玉林分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -6787,14 +7215,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T21:27:58.034462",
-      "last_seen_at": "2026-12-20T20:45:06.929918"
+      "last_seen_at": "2026-12-21T20:37:16.176642"
     },
     {
       "id": 1198651,
       "title": "财务管理（玉林）",
       "company": "中国电信玉林分公司",
       "brand": "中国电信玉林分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -6842,14 +7270,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T21:27:58.034462",
-      "last_seen_at": "2026-12-20T20:45:06.929918"
+      "last_seen_at": "2026-12-21T20:37:16.176642"
     },
     {
       "id": 1198650,
       "title": "电源维护（贵港）",
       "company": "中国电信贵港分公司",
       "brand": "中国电信贵港分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -6897,14 +7325,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T21:27:58.034462",
-      "last_seen_at": "2026-12-20T20:45:06.929918"
+      "last_seen_at": "2026-12-21T20:37:16.176642"
     },
     {
       "id": 1198649,
       "title": "电源维护（来宾）",
       "company": "中国电信来宾分公司",
       "brand": "中国电信来宾分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -6952,14 +7380,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T21:27:58.034462",
-      "last_seen_at": "2026-12-20T20:45:06.929918"
+      "last_seen_at": "2026-12-21T20:37:16.176642"
     },
     {
       "id": 1198648,
       "title": "电源维护（玉林）",
       "company": "中国电信玉林分公司",
       "brand": "中国电信玉林分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -7007,14 +7435,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T21:27:58.034462",
-      "last_seen_at": "2026-12-20T20:45:06.929918"
+      "last_seen_at": "2026-12-21T20:37:16.176642"
     },
     {
       "id": 1198646,
       "title": "电源维护（梧州）",
       "company": "中国电信梧州分公司",
       "brand": "中国电信梧州分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -7062,14 +7490,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T21:27:58.034462",
-      "last_seen_at": "2026-12-20T20:45:06.929918"
+      "last_seen_at": "2026-12-21T20:37:16.176642"
     },
     {
       "id": 1196805,
       "title": "综合法务（玉林）",
       "company": "中国电信玉林分公司",
       "brand": "中国电信玉林分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -7119,14 +7547,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T19:24:23.023541",
-      "last_seen_at": "2026-12-20T19:29:19.047401"
+      "last_seen_at": "2026-12-21T19:09:59.368001"
     },
     {
       "id": 1196804,
       "title": "财务管理（玉林）",
       "company": "中国电信玉林分公司",
       "brand": "中国电信玉林分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -7178,14 +7606,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T19:24:23.023541",
-      "last_seen_at": "2026-12-20T19:29:19.047401"
+      "last_seen_at": "2026-12-21T19:09:59.368001"
     },
     {
       "id": 1196800,
       "title": "综合法务（北海）",
       "company": "中国电信北海分公司",
       "brand": "中国电信北海分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -7233,14 +7661,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T19:24:23.023541",
-      "last_seen_at": "2026-12-20T19:29:19.047401"
+      "last_seen_at": "2026-12-21T19:09:59.368001"
     },
     {
       "id": 1196799,
       "title": "电源维护（梧州）",
       "company": "中国电信梧州分公司",
       "brand": "中国电信梧州分公司",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Sv6mzvkPfJ1WtUUA3vDBjX.ico",
       "company_tags": [
         "soe",
         "listed"
@@ -7291,14 +7719,14 @@
       ],
       "posted_at": "2026-12-08T02:35:45",
       "first_seen_at": "2026-12-08T19:24:23.023541",
-      "last_seen_at": "2026-12-20T19:29:19.047401"
+      "last_seen_at": "2026-12-21T19:09:59.368001"
     },
     {
       "id": 1198211,
       "title": "eXplore Tires Manufacturing Trainee",
       "company": "ContinentalAG",
       "brand": "ContinentalAG",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3XVSIXZ0bCZ2rNsUk1pUb9r.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/smOuvmWOts2gnrvgJmA7a.png",
       "company_tags": [
         "listed"
       ],
@@ -7345,14 +7773,14 @@
       ],
       "posted_at": "2026-12-08T00:53:54.509000",
       "first_seen_at": "2026-12-08T20:37:52.310342",
-      "last_seen_at": "2026-12-20T20:40:29.520844"
+      "last_seen_at": "2026-12-21T20:34:40.311850"
     },
     {
       "id": 1198212,
       "title": "eXplore Tires Engineering Trainee",
       "company": "ContinentalAG",
       "brand": "ContinentalAG",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3XVSIXZ0bCZ2rNsUk1pUb9r.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/smOuvmWOts2gnrvgJmA7a.png",
       "company_tags": [
         "listed"
       ],
@@ -7400,7 +7828,7 @@
       ],
       "posted_at": "2026-12-08T00:48:42.085000",
       "first_seen_at": "2026-12-08T20:37:52.310342",
-      "last_seen_at": "2026-12-20T20:40:29.520844"
+      "last_seen_at": "2026-12-21T20:34:40.311850"
     },
     {
       "id": 1197432,
@@ -7536,7 +7964,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:52:22.520230",
-      "last_seen_at": "2026-12-20T20:21:09.378931"
+      "last_seen_at": "2026-12-21T19:51:24.611171"
     },
     {
       "id": 1197423,
@@ -7668,7 +8096,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:52:22.520230",
-      "last_seen_at": "2026-12-20T20:21:09.378931"
+      "last_seen_at": "2026-12-21T19:51:24.611171"
     },
     {
       "id": 1197422,
@@ -7801,7 +8229,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:52:22.520230",
-      "last_seen_at": "2026-12-20T20:21:09.378931"
+      "last_seen_at": "2026-12-21T19:51:24.611171"
     },
     {
       "id": 1210921,
@@ -7854,7 +8282,7 @@
       "skills": [],
       "posted_at": "2026-12-07T10:04:03",
       "first_seen_at": "2026-12-15T22:24:44.233959",
-      "last_seen_at": "2026-12-20T22:20:26.882780"
+      "last_seen_at": "2026-12-21T22:20:43.448812"
     },
     {
       "id": 1196258,
@@ -7935,7 +8363,7 @@
       ],
       "posted_at": "2026-12-07T08:48:03",
       "first_seen_at": "2026-12-07T21:21:58.225824",
-      "last_seen_at": "2026-12-20T20:59:15.063504"
+      "last_seen_at": "2026-12-21T21:10:23.338547"
     },
     {
       "id": 1195686,
@@ -8001,7 +8429,7 @@
       ],
       "posted_at": "2026-12-07T03:33:02",
       "first_seen_at": "2026-12-07T20:49:26.237040",
-      "last_seen_at": "2026-12-20T19:51:13.412784"
+      "last_seen_at": "2026-12-21T19:53:16.966463"
     },
     {
       "id": 1195018,
@@ -8061,14 +8489,14 @@
       ],
       "posted_at": "2026-12-07T02:25:09.289000",
       "first_seen_at": "2026-12-07T19:47:15.255411",
-      "last_seen_at": "2026-12-20T19:30:51.647536"
+      "last_seen_at": "2026-12-21T19:33:34.307405"
     },
     {
       "id": 1195016,
       "title": "创作者/社区运营实习生",
       "company": "Vivix AI",
       "brand": "Vivix AI",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1iV0AU2Ufk5Q24W7mc1yYkKe.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/LBi7F3bQYQc1jiuCa42V3zm.png",
       "company_tags": [
         "unicorn"
       ],
@@ -8120,7 +8548,7 @@
       ],
       "posted_at": "2026-12-07T02:25:09.289000",
       "first_seen_at": "2026-12-07T19:47:09.796308",
-      "last_seen_at": "2026-12-20T19:30:45.813601"
+      "last_seen_at": "2026-12-21T19:33:28.519301"
     },
     {
       "id": 1194495,
@@ -8169,7 +8597,7 @@
       "skills": [],
       "posted_at": "2026-12-07T01:00:16",
       "first_seen_at": "2026-12-07T19:16:59.766290",
-      "last_seen_at": "2026-12-20T19:13:13.957904"
+      "last_seen_at": "2026-12-21T19:13:25.650446"
     },
     {
       "id": 1196231,
@@ -8226,7 +8654,7 @@
       ],
       "posted_at": "2026-12-06T19:39:07",
       "first_seen_at": "2026-12-07T21:15:58.250482",
-      "last_seen_at": "2026-12-20T19:25:18.091700"
+      "last_seen_at": "2026-12-21T21:02:23.740994"
     },
     {
       "id": 1197061,
@@ -8273,7 +8701,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-08T19:30:36.609546",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1196995,
@@ -8320,7 +8748,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-08T19:29:11.868281",
-      "last_seen_at": "2026-12-20T19:21:02.406387"
+      "last_seen_at": "2026-12-21T19:21:42.334429"
     },
     {
       "id": 1194803,
@@ -8365,7 +8793,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:30:47.300101",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1194802,
@@ -8410,7 +8838,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:30:47.300101",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1194801,
@@ -8455,7 +8883,7 @@
       "skills": [],
       "posted_at": "2026-12-04T16:00:00",
       "first_seen_at": "2026-12-07T19:30:47.300101",
-      "last_seen_at": "2026-12-20T19:24:26.393835"
+      "last_seen_at": "2026-12-21T19:24:56.844609"
     },
     {
       "id": 1193474,
@@ -8510,7 +8938,7 @@
       ],
       "posted_at": "2026-12-04T13:11:35",
       "first_seen_at": "2026-12-04T21:34:46.435709",
-      "last_seen_at": "2026-12-20T22:12:53.288001"
+      "last_seen_at": "2026-12-21T22:15:20.476594"
     },
     {
       "id": 1193053,
@@ -8571,7 +8999,7 @@
       ],
       "posted_at": "2026-12-04T10:49:02",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-20T20:01:18.641289"
+      "last_seen_at": "2026-12-21T20:53:14.040452"
     },
     {
       "id": 1193054,
@@ -8635,7 +9063,7 @@
       ],
       "posted_at": "2026-12-04T10:46:37",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-20T20:01:18.641289"
+      "last_seen_at": "2026-12-21T20:53:14.040452"
     },
     {
       "id": 1193373,
@@ -8754,7 +9182,7 @@
       ],
       "posted_at": "2026-12-04T09:30:26",
       "first_seen_at": "2026-12-04T20:22:21.486703",
-      "last_seen_at": "2026-12-20T21:17:00.271044"
+      "last_seen_at": "2026-12-21T20:17:00.912833"
     },
     {
       "id": 1192405,
@@ -8814,7 +9242,7 @@
       ],
       "posted_at": "2026-12-04T08:03:00",
       "first_seen_at": "2026-12-04T19:50:17.705208",
-      "last_seen_at": "2026-12-20T19:02:06.688301"
+      "last_seen_at": "2026-12-21T19:02:28.207915"
     },
     {
       "id": 1193684,
@@ -8867,7 +9295,7 @@
       "skills": [],
       "posted_at": "2026-12-04T07:55:28",
       "first_seen_at": "2026-12-04T22:04:23.240758",
-      "last_seen_at": "2026-12-20T22:20:26.882780"
+      "last_seen_at": "2026-12-21T22:20:43.448812"
     },
     {
       "id": 1193683,
@@ -8920,7 +9348,7 @@
       ],
       "posted_at": "2026-12-04T07:51:56",
       "first_seen_at": "2026-12-04T22:04:23.240758",
-      "last_seen_at": "2026-12-20T22:20:26.882780"
+      "last_seen_at": "2026-12-21T22:20:43.448812"
     },
     {
       "id": 1193555,
@@ -8986,14 +9414,14 @@
       ],
       "posted_at": "2026-12-04T07:39:56",
       "first_seen_at": "2026-12-04T21:52:17.840998",
-      "last_seen_at": "2026-12-20T22:48:21.647568"
+      "last_seen_at": "2026-12-21T20:45:38.068142"
     },
     {
       "id": 1193558,
       "title": "CTA因子研究员（校招）",
       "company": "Tianyan Capital",
       "brand": "Tianyan Capital",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3tcvNV4jDgqlJi2j91YjWMT.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/tianyancapital/98902#/job/3acb2c8f-d98b-4b11-904e-e938ee5ab90c",
       "status": "open",
@@ -9034,7 +9462,7 @@
       ],
       "posted_at": "2026-12-04T05:52:01",
       "first_seen_at": "2026-12-04T21:54:23.526437",
-      "last_seen_at": "2026-12-20T22:56:56.115062"
+      "last_seen_at": "2026-12-21T20:48:23.376278"
     },
     {
       "id": 1192085,
@@ -9091,7 +9519,7 @@
       ],
       "posted_at": "2026-12-03T23:18:33.640000",
       "first_seen_at": "2026-12-04T19:27:02.881796",
-      "last_seen_at": "2026-12-20T19:19:09.520090"
+      "last_seen_at": "2026-12-21T19:21:05.535126"
     },
     {
       "id": 1194497,
@@ -9151,140 +9579,7 @@
       ],
       "posted_at": "2026-12-03T18:58:53.318000",
       "first_seen_at": "2026-12-07T19:17:05.787973",
-      "last_seen_at": "2026-12-20T19:11:28.934808"
-    },
-    {
-      "id": 1192461,
-      "title": "商业领导力管理培训生项目（CLP）",
-      "company": "GE HEALTHCARE",
-      "brand": "GE HEALTHCARE",
-      "company_logo_url": "https://latam.gehealthcare.com/etc.clientlibs/gehealthcare/clientlibs/clientlib-site/resources/favicons/favicon.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://careers.gehealthcare.com/global/en/job/GEVGHLGLOBALR4050556EXTERNALENGLOBAL/商业领导力管理培训生项目-CLP",
-      "status": "open",
-      "cities": [
-        "北京",
-        "上海",
-        "广州",
-        "成都",
-        "济南",
-        "天津",
-        "长沙",
-        "南京",
-        "西安",
-        "乌鲁木齐",
-        "太原",
-        "杭州",
-        "福州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        },
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        },
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "济南"
-        },
-        {
-          "country": "CN",
-          "province": "天津",
-          "city": "天津"
-        },
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        },
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        },
-        {
-          "country": "CN",
-          "province": "陕西",
-          "city": "西安"
-        },
-        {
-          "country": "CN",
-          "province": "新疆",
-          "city": "乌鲁木齐"
-        },
-        {
-          "country": "CN",
-          "province": "山西",
-          "city": "太原"
-        },
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "福建",
-          "city": "福州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "医疗销售",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": 1,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "生物医学工程",
-        "临床医学"
-      ],
-      "graduation_requirement": "2026年9月至2027年7月毕业的海内外毕业生或工作1年内的同学均可申请（可提前实习的同学优先考虑）；",
-      "major_requirement": "本科及以上学历，专业不限，临床医学、生物医学工程、医学影像专业、商科等相关专业优先；",
-      "major_status": "unrestricted",
-      "overseas_students": true,
-      "experience_level": "lt1",
-      "experience_requirement": "2026年9月至2027年7月毕业的海内外毕业生或工作1年内的同学均可申请（可提前实习的同学优先考虑）",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "医疗行业的基本了解",
-        "沟通能力",
-        "团队协作能力",
-        "逻辑思维和分析能力",
-        "中英文表达能力"
-      ],
-      "posted_at": "2026-12-03T16:00:00",
-      "first_seen_at": "2026-12-04T20:01:21.227720",
-      "last_seen_at": "2026-12-20T20:21:09.378931"
+      "last_seen_at": "2026-12-21T19:13:38.781796"
     },
     {
       "id": 1192189,
@@ -9347,7 +9642,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:34:57.282768",
-      "last_seen_at": "2026-12-20T19:24:55.409621"
+      "last_seen_at": "2026-12-21T19:25:03.646825"
     },
     {
       "id": 1191774,
@@ -9398,14 +9693,14 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:07:52.184304",
-      "last_seen_at": "2026-12-20T19:07:28.392779"
+      "last_seen_at": "2026-12-21T19:06:27.095278"
     },
     {
       "id": 1186693,
       "title": "项目实习生-首席经济学家办公室(J20004)",
       "company": "中金公司",
       "brand": "中金公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49aIXq2iFgwS2AJbJZ3Ho1Wn.png",
       "company_tags": [
         "listed"
       ],
@@ -9452,14 +9747,14 @@
       ],
       "posted_at": "2026-12-03T10:34:20",
       "first_seen_at": "2026-12-03T17:01:51.590947",
-      "last_seen_at": "2026-12-20T20:09:02.985924"
+      "last_seen_at": "2026-12-21T20:11:13.723019"
     },
     {
       "id": 1186451,
       "title": "2027届校招中国水利电力对外有限公司葡萄牙语岗(J49463)",
       "company": "中国水利电力对外有限公司",
       "brand": "中国水利电力对外",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
       "company_tags": [
         "soe",
         "listed"
@@ -9498,7 +9793,7 @@
       ],
       "posted_at": "2026-12-03T09:26:44",
       "first_seen_at": "2026-12-03T16:47:35.922378",
-      "last_seen_at": "2026-12-20T20:03:27.567611"
+      "last_seen_at": "2026-12-21T20:05:35.813287"
     },
     {
       "id": 1191411,
@@ -9551,7 +9846,7 @@
       "skills": [],
       "posted_at": "2026-12-03T09:08:04",
       "first_seen_at": "2026-12-03T19:46:34.868230",
-      "last_seen_at": "2026-12-20T22:18:29.804298"
+      "last_seen_at": "2026-12-21T22:18:53.583019"
     },
     {
       "id": 1190241,
@@ -9611,7 +9906,7 @@
       ],
       "posted_at": "2026-12-03T07:53:16",
       "first_seen_at": "2026-12-03T18:44:16.674429",
-      "last_seen_at": "2026-12-20T21:58:52.649802"
+      "last_seen_at": "2026-12-21T21:58:28.031729"
     },
     {
       "id": 1189746,
@@ -9707,7 +10002,7 @@
       ],
       "posted_at": "2026-12-03T02:49:56",
       "first_seen_at": "2026-12-03T17:15:38.137083",
-      "last_seen_at": "2026-12-20T20:31:05.847496"
+      "last_seen_at": "2026-12-21T20:34:40.748757"
     },
     {
       "id": 1188059,
@@ -9766,7 +10061,7 @@
       ],
       "posted_at": "2026-12-03T02:26:15",
       "first_seen_at": "2026-12-03T17:54:56.820443",
-      "last_seen_at": "2026-12-20T20:50:23.793301"
+      "last_seen_at": "2026-12-21T20:52:22.211095"
     },
     {
       "id": 1184258,
@@ -9824,7 +10119,7 @@
       ],
       "posted_at": "2026-12-03T02:14:20",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184265,
@@ -9876,7 +10171,7 @@
       "skills": [],
       "posted_at": "2026-12-03T02:13:48",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184268,
@@ -9932,7 +10227,7 @@
       ],
       "posted_at": "2026-12-03T02:13:23",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184272,
@@ -9988,7 +10283,7 @@
       ],
       "posted_at": "2026-12-03T02:12:25",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1184274,
@@ -10047,7 +10342,7 @@
       ],
       "posted_at": "2026-12-03T02:12:20",
       "first_seen_at": "2026-12-03T16:06:09.771083",
-      "last_seen_at": "2026-12-20T19:07:12.544334"
+      "last_seen_at": "2026-12-21T19:07:32.339342"
     },
     {
       "id": 1186646,
@@ -10108,7 +10403,7 @@
       ],
       "posted_at": "2026-12-03T01:49:00",
       "first_seen_at": "2026-12-03T16:57:02.031282",
-      "last_seen_at": "2026-12-20T19:02:06.688301"
+      "last_seen_at": "2026-12-21T19:02:28.207915"
     },
     {
       "id": 1190252,
@@ -10164,7 +10459,7 @@
       ],
       "posted_at": "2026-12-03T01:22:49.704912",
       "first_seen_at": "2026-12-03T18:44:47.256597",
-      "last_seen_at": "2026-12-20T21:58:46.579326"
+      "last_seen_at": "2026-12-21T21:58:36.639852"
     },
     {
       "id": 1186626,
@@ -10218,7 +10513,7 @@
       ],
       "posted_at": "2026-12-03T00:22:30.131000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-20T19:36:55.076154"
+      "last_seen_at": "2026-12-21T19:39:05.121197"
     },
     {
       "id": 1186628,
@@ -10275,7 +10570,7 @@
       ],
       "posted_at": "2026-12-03T00:12:43.696000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-20T19:36:55.076154"
+      "last_seen_at": "2026-12-21T19:39:05.121197"
     },
     {
       "id": 1186633,
@@ -10332,7 +10627,7 @@
       ],
       "posted_at": "2026-12-02T23:58:14.245000",
       "first_seen_at": "2026-12-03T16:55:50.735236",
-      "last_seen_at": "2026-12-20T19:36:55.076154"
+      "last_seen_at": "2026-12-21T19:39:05.121197"
     },
     {
       "id": 1186246,
@@ -10390,7 +10685,7 @@
       ],
       "posted_at": "2026-12-02T19:05:15.777000",
       "first_seen_at": "2026-12-03T16:38:27.243270",
-      "last_seen_at": "2026-12-20T19:24:59.699129"
+      "last_seen_at": "2026-12-21T19:27:25.525780"
     },
     {
       "id": 1191355,
@@ -10452,7 +10747,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T19:03:59.316978",
-      "last_seen_at": "2026-12-20T20:47:45.792076"
+      "last_seen_at": "2026-12-21T21:10:24.338895"
     },
     {
       "id": 1187752,
@@ -10516,7 +10811,7 @@
       ],
       "posted_at": "2026-12-02T09:03:29",
       "first_seen_at": "2026-12-03T17:48:30.835322",
-      "last_seen_at": "2026-12-20T21:00:51.418751"
+      "last_seen_at": "2026-12-21T21:06:52.159702"
     },
     {
       "id": 1191617,
@@ -10525,6 +10820,7 @@
       "brand": "双汇",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1odXYb2nwZEB3W2bIH1H7Lkk.ico",
       "company_tags": [
+        "foreign",
         "listed"
       ],
       "url": "https://shuanghui.zhiye.com/campus/detail?jobAdId=828d432c-1403-44dc-9c6a-8d68f658200b",
@@ -10565,7 +10861,7 @@
       ],
       "posted_at": "2026-12-02T08:59:33",
       "first_seen_at": "2026-12-03T20:13:57.782867",
-      "last_seen_at": "2026-12-20T19:11:23.513468"
+      "last_seen_at": "2026-12-21T19:11:33.689992"
     },
     {
       "id": 1188072,
@@ -10619,7 +10915,7 @@
       ],
       "posted_at": "2026-12-02T06:51:19",
       "first_seen_at": "2026-12-03T17:54:57.490673",
-      "last_seen_at": "2026-12-20T19:54:54.669016"
+      "last_seen_at": "2026-12-21T20:20:23.648980"
     },
     {
       "id": 1189565,
@@ -10673,7 +10969,7 @@
       ],
       "posted_at": "2026-12-02T02:31:25",
       "first_seen_at": "2026-12-03T18:15:58.957010",
-      "last_seen_at": "2026-12-20T20:50:23.350657"
+      "last_seen_at": "2026-12-21T20:40:41.637547"
     },
     {
       "id": 1184918,
@@ -10682,6 +10978,7 @@
       "brand": "河南双汇投资发展",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1odXYb2nwZEB3W2bIH1H7Lkk.ico",
       "company_tags": [
+        "foreign",
         "listed"
       ],
       "url": "https://xiaoyuan.zhaopin.com/job/CC226244220J41049527704",
@@ -10722,7 +11019,7 @@
       ],
       "posted_at": "2026-12-02T00:59:39.289000",
       "first_seen_at": "2026-12-03T16:15:52.407888",
-      "last_seen_at": "2026-12-20T19:21:42.326173"
+      "last_seen_at": "2026-12-21T19:22:24.130021"
     },
     {
       "id": 1185065,
@@ -10779,7 +11076,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T16:17:55.213362",
-      "last_seen_at": "2026-12-20T19:13:16.661987"
+      "last_seen_at": "2026-12-21T19:13:28.817738"
     },
     {
       "id": 1186685,
@@ -10848,7 +11145,7 @@
       ],
       "posted_at": "2026-12-01T08:16:00",
       "first_seen_at": "2026-12-03T16:59:59.250486",
-      "last_seen_at": "2026-12-20T19:05:54.196681"
+      "last_seen_at": "2026-12-21T19:06:09.639943"
     },
     {
       "id": 1186776,
@@ -10902,7 +11199,7 @@
       ],
       "posted_at": "2026-12-01T07:11:16",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1186777,
@@ -10958,7 +11255,7 @@
       ],
       "posted_at": "2026-12-01T07:09:57",
       "first_seen_at": "2026-12-03T17:07:51.913545",
-      "last_seen_at": "2026-12-20T20:12:51.838653"
+      "last_seen_at": "2026-12-21T20:15:30.838269"
     },
     {
       "id": 1191567,
@@ -11016,7 +11313,7 @@
       ],
       "posted_at": "2026-12-01T05:26:31",
       "first_seen_at": "2026-12-03T20:01:42.463053",
-      "last_seen_at": "2026-12-20T22:30:24.665463"
+      "last_seen_at": "2026-12-21T22:30:22.993222"
     },
     {
       "id": 1190634,
@@ -11098,7 +11395,7 @@
       ],
       "posted_at": "2026-12-01T04:05:52",
       "first_seen_at": "2026-12-03T18:55:08.677237",
-      "last_seen_at": "2026-12-20T21:54:26.963206"
+      "last_seen_at": "2026-12-21T20:19:02.614194"
     },
     {
       "id": 1191067,
@@ -11172,14 +11469,14 @@
       ],
       "posted_at": "2026-12-01T02:06:54",
       "first_seen_at": "2026-12-03T19:14:58.816270",
-      "last_seen_at": "2026-12-20T22:04:29.208683"
+      "last_seen_at": "2026-12-21T22:04:41.944779"
     },
     {
       "id": 1191034,
       "title": "国际营销专员（风电）",
       "company": "三一集团有限公司",
       "brand": "三一集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3w1kBC1XdTqm3hTQeR327hLH.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mHjfE4qMKlC32QilT4pjJdC.png",
       "company_tags": [
         "listed"
       ],
@@ -11246,7 +11543,7 @@
       ],
       "posted_at": "2026-12-01T02:06:54",
       "first_seen_at": "2026-12-03T19:13:01.434969",
-      "last_seen_at": "2026-12-20T22:00:32.128055"
+      "last_seen_at": "2026-12-21T22:00:54.421622"
     },
     {
       "id": 1186219,
@@ -11307,7 +11604,7 @@
       ],
       "posted_at": "2026-12-01T01:44:57.127000",
       "first_seen_at": "2026-12-03T16:37:58.761779",
-      "last_seen_at": "2026-12-20T19:24:53.670118"
+      "last_seen_at": "2026-12-21T19:27:16.183705"
     },
     {
       "id": 1190095,
@@ -11368,7 +11665,7 @@
       ],
       "posted_at": "2026-12-01T01:30:04.647000",
       "first_seen_at": "2026-12-03T18:39:58.363426",
-      "last_seen_at": "2026-12-20T21:08:23.490848"
+      "last_seen_at": "2026-12-21T19:46:59.892316"
     },
     {
       "id": 1190099,
@@ -11429,7 +11726,7 @@
       ],
       "posted_at": "2026-12-01T01:28:20.723000",
       "first_seen_at": "2026-12-03T18:39:58.363426",
-      "last_seen_at": "2026-12-20T21:08:23.490848"
+      "last_seen_at": "2026-12-21T19:46:59.892316"
     },
     {
       "id": 1190102,
@@ -11488,7 +11785,7 @@
       ],
       "posted_at": "2026-11-30T23:51:15.655000",
       "first_seen_at": "2026-12-03T18:39:58.363426",
-      "last_seen_at": "2026-12-20T21:08:23.490848"
+      "last_seen_at": "2026-12-21T19:46:59.892316"
     },
     {
       "id": 1185205,
@@ -11553,261 +11850,7 @@
       ],
       "posted_at": "2026-11-30T19:39:40.493000",
       "first_seen_at": "2026-12-03T16:20:36.120156",
-      "last_seen_at": "2026-12-20T19:13:23.686881"
-    },
-    {
-      "id": 1187779,
-      "title": "Consulting Internship, Europe Campus, Greater China",
-      "company": "Boston Consulting Group",
-      "brand": "Boston Consulting Group",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mLfVVeIYX63BrzUz4ajPsj.jpg",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://careers.bcg.com/global/en/job/BCG1US68264EXTERNALENGLOBAL/Consulting-Internship-Europe-Campus-Greater-China",
-      "status": "open",
-      "cities": [
-        "上海",
-        "北京",
-        "深圳",
-        "香港"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        },
-        {
-          "country": "HK",
-          "province": "香港特别行政区",
-          "city": "香港"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "咨询/翻译/法律",
-      "subcategory": "咨询/调研",
-      "category_l3": "战略咨询",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": "Undergraduate, Masters, PhD, MD, JD, and MBA students from Europe campus with graduation dates between October 2027 – September 2028",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Strategic thinking",
-        "analytical skills",
-        "hypothesis-driven problem solving approach",
-        "numerical skills",
-        "communication skills",
-        "Business proficiency in both Mandarin and English"
-      ],
-      "posted_at": "2026-11-30T16:00:00",
-      "first_seen_at": "2026-12-03T17:49:44.029665",
-      "last_seen_at": "2026-12-20T20:45:06.927766"
-    },
-    {
-      "id": 1187456,
-      "title": "生产技术岗",
-      "company": "江苏交通控股有限公司",
-      "brand": "江苏交通控股",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1pYFNj6Cdwu13dXEPb5vn3.svg",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://jchctalent.jchc.cn/SU670880151eb8050fc7eaa782/pb/posDetail.html?postId=6b1113d8a7d983ea54099057&postType=campus",
-      "status": "open",
-      "cities": [
-        "泰州",
-        "徐州",
-        "盐城"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "泰州"
-        },
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "徐州"
-        },
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "盐城"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": "电力工程师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [
-        "电气工程及其自动化"
-      ],
-      "graduation_requirement": "招聘对象为2026年未就业高校毕业生、2027年应届高校毕业生，国内应届毕业生应在2027年9月30日前取得相应的学历学位证书。\n港澳台地区和国外院校毕业生应在2027年12月31日前取得学位证书或教育部留学服务中心出具的国外学历学位认证书。",
-      "major_requirement": "硕士研究生及以上学历，电气工程、新能源、控制技术、工程类等相关专业。",
-      "major_status": "required",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "电气专业技术、新能源科学、自动控制技术或工程类相关专业知识基础",
-        "故障诊断及应急处置能力"
-      ],
-      "posted_at": "2026-11-30T16:00:00",
-      "first_seen_at": "2026-12-03T17:35:52.278109",
-      "last_seen_at": "2026-12-20T21:25:27.334058"
-    },
-    {
-      "id": 1185834,
-      "title": "山东中建城市发展有限公司-商务管理岗",
-      "company": "山东中建城市发展有限公司",
-      "brand": "山东中建城市发展",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229463512559128565",
-      "status": "open",
-      "cities": [
-        "广州",
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "工程管理",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [],
-      "graduation_requirement": "中建八局城市发展有限公司2026届校园招聘\n2026届硕士及以上学历毕业生\n注：中国境内高校毕业生以毕业证、学位证为准，中国境外高校毕业生以毕业证、教育部学历认证为准。",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-30T16:00:00",
-      "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
-    },
-    {
-      "id": 1185832,
-      "title": "山东中建城市发展有限公司-财务管理岗",
-      "company": "山东中建城市发展有限公司",
-      "brand": "山东中建城市发展",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229463550173646837",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [],
-      "graduation_requirement": "中建八局城市发展有限公司2026届校园招聘\n2026届硕士及以上学历毕业生\n注：中国境内高校毕业生以毕业证、学位证为准，中国境外高校毕业生以毕业证、教育部学历认证为准。",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2026
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-30T16:00:00",
-      "first_seen_at": "2026-12-03T16:29:29.733003",
-      "last_seen_at": "2026-12-20T19:19:32.959635"
+      "last_seen_at": "2026-12-21T19:15:31.833997"
     }
   ]
 }

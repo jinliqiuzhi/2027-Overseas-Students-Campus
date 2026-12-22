@@ -1,8 +1,8 @@
 # 2027 海归留学生校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的明确欢迎海外毕业生 / 留学生的校招与实习岗位，共 **198** 个，每天自动更新。
+最近 30 天企业官网新发布的明确欢迎海外毕业生 / 留学生的校招与实习岗位，共 **197** 个，每天自动更新。
 
-最近更新：**2026-12-21**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>198</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&overseasStudents=true&from=github&intent=%E6%B5%B7%E5%BD%92%E7%95%99%E5%AD%A6%E7%94%9F%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_special_overseas">锦鲤求职 · 海归留学生校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>197</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&overseasStudents=true&from=github&intent=%E6%B5%B7%E5%BD%92%E7%95%99%E5%AD%A6%E7%94%9F%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_special_overseas">锦鲤求职 · 海归留学生校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&overseasStudents=true&from=github&intent=%E6%B5%B7%E5%BD%92%E7%95%99%E5%AD%A6%E7%94%9F%E6%A0%A1%E6%8B%9B&utm_source=github&utm_medium=readme_site&utm_campaign=2027_special_overseas">
@@ -30,20 +30,21 @@
 
 ## 目录
 
-- [人力/财务/行政](#人力财务行政)（31）
-- [技术](#技术)（28）
-- [金融](#金融)（20）
+- [人力/财务/行政](#人力财务行政)（32）
+- [技术](#技术)（30）
+- [金融](#金融)（21）
 - [咨询/翻译/法律](#咨询翻译法律)（16）
 - [销售](#销售)（16）
-- [客服/运营](#客服运营)（15）
-- [生产制造](#生产制造)（15）
+- [客服/运营](#客服运营)（14）
+- [生产制造](#生产制造)（14）
 - [教育培训](#教育培训)（13）
-- [其他](#其他)（44）
+- [其他](#其他)（41）
 
 ## 人力/财务/行政
 
 | 公司 | 岗位（点击投递） | 城市 | 类型 | 发布日 | 截止 |
 |---|---|---|---|---|---|
+| **字节跳动** | **[AI隐私BP实习生 - TikTok研发](https://jinliqiuzhi.com/jobs/1217457.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 北京、上海、杭州 | 实习 | 2026-12-21 | — |
 | **中国电科** | **[审计业务岗](https://jinliqiuzhi.com/jobs/1215331.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 北京 | 校招 | 2026-12-17 | — |
 | ↳ | **[审计业务岗](https://jinliqiuzhi.com/jobs/1215203.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 北京 | 校招 | 2026-12-17 | — |
 | **国电投共享服务** | **[财务会计岗](https://jinliqiuzhi.com/jobs/1213656.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 苏州 | 校招 | 2026-12-17 | — |
@@ -56,6 +57,7 @@
 | **Allianz Insurance** | **[2027 Winter Internship Program - Legal & Compliance Office Intern](https://jinliqiuzhi.com/jobs/1204685.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | — | 实习 | 2026-12-11 | — |
 | **中核工程咨询** | **[财务管理(J31071)](https://jinliqiuzhi.com/jobs/1203666.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 北京 | 校招 | 2026-12-10 | — |
 | **中金公司** | **[项目实习生-战客协同岗(J20009)](https://jinliqiuzhi.com/jobs/1203640.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 北京 | 实习 | 2026-12-10 | — |
+| **百度** | **[运营管理中台-采购行政实习生（J107878）](https://jinliqiuzhi.com/jobs/1200053.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 深圳 | 实习 | 2026-12-09 | — |
 | **国家电投集团云南国际电力投资** | **[法律事务](https://jinliqiuzhi.com/jobs/1199304.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | — | 校招 | 2026-12-09 | — |
 | ↳ | **[法律事务](https://jinliqiuzhi.com/jobs/1199263.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | — | 校招 | 2026-12-09 | — |
 | **月之暗面** | **[法务实习生（涉外方向）](https://jinliqiuzhi.com/jobs/1196621.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | — | 实习 | 2026-12-08 | — |
@@ -74,15 +76,16 @@
 | ↳ | **[中国原子能财务共享中心-会计核算岗(J31678)](https://jinliqiuzhi.com/jobs/1186777.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 天津 | 校招 | 2026-12-01 | — |
 | **药明康德** | **[项目助理实习生（业务平台）(J25555)](https://jinliqiuzhi.com/jobs/1191567.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 上海 | 实习 | 2026-12-01 | — |
 | **佳期投资** | **[合规/法务实习生](https://jinliqiuzhi.com/jobs/1190102.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 上海 | 实习 | 2026-12-01 | — |
-| **山东中建城市发展** | **[山东中建城市发展有限公司-财务管理岗](https://jinliqiuzhi.com/jobs/1185832.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 成都 | 校招 | 2026-12-01 | — |
 
 ## 技术
 
 | 公司 | 岗位（点击投递） | 城市 | 类型 | 发布日 | 截止 |
 |---|---|---|---|---|---|
-| **聚宽投资** | **[量化数据实习生(另类数据与衍生指标方向)](https://jinliqiuzhi.com/jobs/1215737.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 实习 | 2026-12-18 | — |
+| **哔哩哔哩** | **[葡萄牙语语音数据与视频译制评测实习生](https://jinliqiuzhi.com/jobs/1218418.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%8A%80%E6%9C%AF)** | 上海 | 实习 | 2026-12-21 | — |
+| ↳ | **[风控实习生（算法）](https://jinliqiuzhi.com/jobs/1218422.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%8A%80%E6%9C%AF)** | 上海 | 实习 | 2026-12-21 | — |
+| **北京国家建筑绿色低碳技术创新中心** | **[建筑节能与能源低碳化方向](https://jinliqiuzhi.com/jobs/1217779.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 校招 | 2026-12-21 | — |
+| **聚宽投资** | **[数据科学实习生(金融数据方向)](https://jinliqiuzhi.com/jobs/1215737.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 实习 | 2026-12-18 | — |
 | **博世** | **[计算机视觉IoT开发工程师 （战略实习生）-CR](https://jinliqiuzhi.com/jobs/1216568.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%8A%80%E6%9C%AF)** | 上海 | 实习 | 2026-12-18 | — |
-| **Allianz Insurance** | **[2027 Winter Internship Program - ePMO Intern](https://jinliqiuzhi.com/jobs/1215913.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%8A%80%E6%9C%AF)** | — | 实习 | 2026-12-18 | — |
 | **海柔创新** | **[解决方案岗（战略大客户）/Solutions Engineer (Strategic Key Accounts)(J13143)](https://jinliqiuzhi.com/jobs/1214766.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%8A%80%E6%9C%AF)** | 深圳 | 校招 | 2026-12-17 | — |
 | **国电投共享服务** | **[运营管理岗](https://jinliqiuzhi.com/jobs/1211473.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%8A%80%E6%9C%AF)** | 苏州 | 校招 | 2026-12-17 | — |
 | ↳ | **[运营管理岗](https://jinliqiuzhi.com/jobs/1211430.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%8A%80%E6%9C%AF)** | 苏州 | 校招 | 2026-12-17 | — |
@@ -113,6 +116,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 类型 | 发布日 | 截止 |
 |---|---|---|---|---|---|
+| **万联证券** | **[科研助理](https://jinliqiuzhi.com/jobs/1219426.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%91%E8%9E%8D)** | 广州 | 实习 | 2026-12-21 | — |
+| **平安银行** | **[银川分行实习生](https://jinliqiuzhi.com/jobs/1218798.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%91%E8%9E%8D)** | 银川 | 实习 | 2026-12-21 | — |
 | **凯读投资** | **[量化研究实习生-校招项目](https://jinliqiuzhi.com/jobs/1215796.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%91%E8%9E%8D)** | 上海、北京 | 实习 | 2026-12-18 | — |
 | **平安银行** | **[北京分行橙光实习生](https://jinliqiuzhi.com/jobs/1207746.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%91%E8%9E%8D)** | 北京 | 实习 | 2026-12-14 | — |
 | **中国平安** | **[权益及衍生品风险管理岗](https://jinliqiuzhi.com/jobs/1207743.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%91%E8%9E%8D)** | 深圳 | 校招 | 2026-12-14 | — |
@@ -121,7 +126,6 @@
 | **国信证券** | **[分析师助理（建筑建材行业，日常实习）(J14113)](https://jinliqiuzhi.com/jobs/1205518.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%91%E8%9E%8D)** | 深圳、上海、北京 | 实习 | 2026-12-11 | — |
 | **广东华兴银行广州分行** | **[金融业务培训生（广州分行）-2027](https://jinliqiuzhi.com/jobs/1203838.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%91%E8%9E%8D)** | 广州 | 校招 | 2026-12-11 | — |
 | **国信证券** | **[研究岗实习生(J14112)](https://jinliqiuzhi.com/jobs/1205519.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%91%E8%9E%8D)** | 深圳 | 实习 | 2026-12-10 | — |
-| **Allianz Insurance** | **[2027 Winter Internship Program - Finance Function Intern](https://jinliqiuzhi.com/jobs/1202190.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%91%E8%9E%8D)** | — | 实习 | 2026-12-10 | — |
 | **WeLab Bank** | **[WeLab Bank - Intern, Bancassurance](https://jinliqiuzhi.com/jobs/1200004.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%91%E8%9E%8D)** | 香港 | 实习 | 2026-12-09 | — |
 | **张家口银行** | **[综合柜员岗-赵县](https://jinliqiuzhi.com/jobs/1198094.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%91%E8%9E%8D)** | 石家庄 | 校招 | 2026-12-09 | — |
 | ↳ | **[综合柜员岗-井陉矿区](https://jinliqiuzhi.com/jobs/1198093.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%91%E8%9E%8D)** | 石家庄 | 校招 | 2026-12-09 | — |
@@ -138,6 +142,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 类型 | 发布日 | 截止 |
 |---|---|---|---|---|---|
+| **哔哩哔哩** | **[越南语语音数据与视频译制评测实习生](https://jinliqiuzhi.com/jobs/1218414.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%92%A8%E8%AF%A2%2F%E7%BF%BB%E8%AF%91%2F%E6%B3%95%E5%BE%8B)** | 上海 | 实习 | 2026-12-21 | — |
 | **字节跳动** | **[翻译项目管理实习生 - TikTok Shop](https://jinliqiuzhi.com/jobs/1213325.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%92%A8%E8%AF%A2%2F%E7%BF%BB%E8%AF%91%2F%E6%B3%95%E5%BE%8B)** | 上海 | 实习 | 2026-12-17 | — |
 | **百度** | **[战略规划实习（J107974）](https://jinliqiuzhi.com/jobs/1211183.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%92%A8%E8%AF%A2%2F%E7%BF%BB%E8%AF%91%2F%E6%B3%95%E5%BE%8B)** | 北京 | 实习 | 2026-12-16 | — |
 | **滴滴** | **[日常实习-商业分析实习生-网约车平台公司【MJ021039】](https://jinliqiuzhi.com/jobs/1207689.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%92%A8%E8%AF%A2%2F%E7%BF%BB%E8%AF%91%2F%E6%B3%95%E5%BE%8B)** | 北京 | 实习 | 2026-12-14 | — |
@@ -153,13 +158,13 @@
 | ↳ | **[日语翻译审校](https://jinliqiuzhi.com/jobs/1186628.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%92%A8%E8%AF%A2%2F%E7%BF%BB%E8%AF%91%2F%E6%B3%95%E5%BE%8B)** | 北京 | 实习 | 2026-12-03 | — |
 | ↳ | **[法语AI译后编辑](https://jinliqiuzhi.com/jobs/1186633.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%92%A8%E8%AF%A2%2F%E7%BF%BB%E8%AF%91%2F%E6%B3%95%E5%BE%8B)** | 北京 | 实习 | 2026-12-03 | — |
 | **滴滴** | **[日常实习-商业分析实习生-网约车【MJ020949】](https://jinliqiuzhi.com/jobs/1189565.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%92%A8%E8%AF%A2%2F%E7%BF%BB%E8%AF%91%2F%E6%B3%95%E5%BE%8B)** | 北京 | 实习 | 2026-12-02 | — |
-| **Boston Consulting Group** | **[Consulting Internship, Europe Campus, Greater China](https://jinliqiuzhi.com/jobs/1187779.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%92%A8%E8%AF%A2%2F%E7%BF%BB%E8%AF%91%2F%E6%B3%95%E5%BE%8B)** | 上海、北京、深圳 | 实习 | 2026-12-01 | — |
 
 ## 销售
 
 | 公司 | 岗位（点击投递） | 城市 | 类型 | 发布日 | 截止 |
 |---|---|---|---|---|---|
-| **通用技术集团国际控股** | **[海外工程商务开发岗位(J20913)](https://jinliqiuzhi.com/jobs/1216997.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | 北京 | 校招 | 2026-12-14 | — |
+| **澳柯玛** | **[业务经理（外贸）(J10626)](https://jinliqiuzhi.com/jobs/1218027.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | 青岛 | 校招 | 2026-12-21 | — |
+| **GE HEALTHCARE** | **[Commercial Leadership Program（CLP）](https://jinliqiuzhi.com/jobs/1218097.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | 北京、上海、广州 | 校招 | 2026-12-21 | — |
 | **欧摩威投资** | **[管培生 - 销售管培生（上海）](https://jinliqiuzhi.com/jobs/1204022.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | 上海 | 校招 | 2026-12-11 | — |
 | **中信证券股份有限公司天津分公司** | **[培训生（营销岗不限专业）｜ 中信证券天津分公司2027年校园招聘](https://jinliqiuzhi.com/jobs/1202766.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | 天津 | 校招 | 2026-12-10 | — |
 | **青岛啤酒** | **[菁英计划（销售）(J12923)](https://jinliqiuzhi.com/jobs/1210920.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | — | 校招 | 2026-12-09 | — |
@@ -168,7 +173,6 @@
 | ↳ | **[Commercial Leadership Program (CLP)](https://jinliqiuzhi.com/jobs/1197423.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | 北京、上海、广州 | 校招 | 2026-12-08 | — |
 | ↳ | **[Commercial Leadership Program (CLP)](https://jinliqiuzhi.com/jobs/1197422.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | 北京、上海、广州 | 校招 | 2026-12-08 | — |
 | **青岛啤酒** | **[菁英计划（销售）(J13041)](https://jinliqiuzhi.com/jobs/1193683.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | — | 校招 | 2026-12-04 | — |
-| **GE HEALTHCARE** | **[商业领导力管理培训生项目（CLP）](https://jinliqiuzhi.com/jobs/1192461.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | 北京、上海、广州 | 校招 | 2026-12-04 | — |
 | **合肥水泥研究设计院** | **[市场开拓工程师](https://jinliqiuzhi.com/jobs/1191774.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | 合肥 | 校招 | 2026-12-04 | — |
 | **正浩创新** | **[【日常实习】销售实习生（德语流利）](https://jinliqiuzhi.com/jobs/1186246.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | 深圳 | 实习 | 2026-12-03 | — |
 | **双汇** | **[双汇-外贸管培学员](https://jinliqiuzhi.com/jobs/1191617.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%94%80%E5%94%AE)** | — | 校招 | 2026-12-02 | — |
@@ -180,14 +184,13 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 类型 | 发布日 | 截止 |
 |---|---|---|---|---|---|
+| **哔哩哔哩** | **[风控实习生（产运）](https://jinliqiuzhi.com/jobs/1218420.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | 上海 | 实习 | 2026-12-21 | — |
 | **中国平安** | **[客户经营策略规划岗](https://jinliqiuzhi.com/jobs/1216359.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | 深圳 | 实习 | 2026-12-18 | — |
 | **字节跳动** | **[3C家电行业运营实习生 - TikTok Shop](https://jinliqiuzhi.com/jobs/1213320.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | 深圳 | 实习 | 2026-12-17 | — |
 | **钛动科技** | **[【国际化管培生】](https://jinliqiuzhi.com/jobs/1212107.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | — | 校招 | 2026-12-16 | — |
 | **希音** | **[用户触达运营实习生](https://jinliqiuzhi.com/jobs/1210186.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | 南京 | 实习 | 2026-12-15 | — |
 | ↳ | **[用户触达运营实习生](https://jinliqiuzhi.com/jobs/1209783.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | — | 实习 | 2026-12-15 | — |
 | **字节跳动** | **[行业招运运营助理实习生 - TikTok Shop](https://jinliqiuzhi.com/jobs/1206523.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | 深圳 | 实习 | 2026-12-14 | — |
-| ↳ | **[日用家纺行业商家运营实习生 - TikTok Shop](https://jinliqiuzhi.com/jobs/1211299.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | 上海 | 实习 | 2026-12-14 | — |
-| **Allianz Insurance** | **[2027 Winter Internship Program - Customer Service Department Intern](https://jinliqiuzhi.com/jobs/1204684.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | — | 实习 | 2026-12-11 | — |
 | **卧安机器人** | **[日本市场营销实习生（社媒运营方向）](https://jinliqiuzhi.com/jobs/1199439.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | 深圳 | 实习 | 2026-12-09 | — |
 | **灵动时刻** | **[创作者/社区运营实习生](https://jinliqiuzhi.com/jobs/1195018.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | 深圳、北京 | 实习 | 2026-12-07 | — |
 | **Vivix AI** | **[创作者/社区运营实习生](https://jinliqiuzhi.com/jobs/1195016.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | 深圳、北京 | 实习 | 2026-12-07 | — |
@@ -214,7 +217,6 @@
 | ↳ | **[eXplore Tires Engineering Trainee](https://jinliqiuzhi.com/jobs/1198212.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 合肥 | 校招 | 2026-12-08 | — |
 | **特斯拉** | **[0-2年毕业生-电驱工艺工程师，装配](https://jinliqiuzhi.com/jobs/1193555.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 上海 | 校招 | 2026-12-04 | — |
 | **广东省环保集团** | **[环境工程师](https://jinliqiuzhi.com/jobs/1186685.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 广州 | 校招 | 2026-12-01 | — |
-| **江苏交通控股** | **[生产技术岗](https://jinliqiuzhi.com/jobs/1187456.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 泰州、徐州、盐城 | 校招 | 2026-12-01 | — |
 
 ## 教育培训
 
@@ -251,8 +253,6 @@
 | ↳ | **[工程管理岗](https://jinliqiuzhi.com/jobs/1194801.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 校招 | 2026-12-05 | — |
 | **中国市政工程华北设计研究总院** | **[隧道工程设计岗（天津本部）——2027届应届毕业生](https://jinliqiuzhi.com/jobs/1192189.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 天津 | 校招 | 2026-12-04 | — |
 | **极兔速递** | **[【集团】置业管培生-土地拓展方向](https://jinliqiuzhi.com/jobs/1185205.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 上海 | 校招 | 2026-12-01 | — |
-| **山东中建城市发展** | **[山东中建城市发展有限公司-商务管理岗](https://jinliqiuzhi.com/jobs/1185834.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 广州、上海 | 校招 | 2026-12-01 | — |
-| **Allianz Insurance** | **[Working Student, Market Management](https://jinliqiuzhi.com/jobs/1215914.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%B8%82%E5%9C%BA%2F%E5%85%AC%E5%85%B3%2F%E5%B9%BF%E5%91%8A)** | — | 实习 | 2026-12-18 | — |
 | **南京世和基因** | **[市场专员（非营销）](https://jinliqiuzhi.com/jobs/1213246.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%B8%82%E5%9C%BA%2F%E5%85%AC%E5%85%B3%2F%E5%B9%BF%E5%91%8A)** | 南京 | 校招 | 2026-12-17 | — |
 | **中国平安** | **[用户研究分析实习生](https://jinliqiuzhi.com/jobs/1210162.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%B8%82%E5%9C%BA%2F%E5%85%AC%E5%85%B3%2F%E5%B9%BF%E5%91%8A)** | 深圳 | 实习 | 2026-12-15 | — |
 | **锐明技术** | **[Global Content and Growth Marketing Management Trainee](https://jinliqiuzhi.com/jobs/1205866.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%B8%82%E5%9C%BA%2F%E5%85%AC%E5%85%B3%2F%E5%B9%BF%E5%91%8A)** | 深圳 | 校招 | 2026-12-11 | — |
@@ -277,7 +277,6 @@
 | ↳ | **[2027精保所心理健康促进科工作人员（编内）](https://jinliqiuzhi.com/jobs/1200643.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%8C%BB%E7%96%97%E5%81%A5%E5%BA%B7)** | 北京 | 校招 | 2026-12-09 | — |
 | ↳ | **[2027精神心理疾病国家临床医学研究中心办公室科研岗（编内）](https://jinliqiuzhi.com/jobs/1200650.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%8C%BB%E7%96%97%E5%81%A5%E5%BA%B7)** | 北京 | 校招 | 2026-12-09 | — |
 | **都正生物** | **[管培生（医药学方向）](https://jinliqiuzhi.com/jobs/1201141.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E5%8C%BB%E7%96%97%E5%81%A5%E5%BA%B7)** | 长沙 | 校招 | 2026-12-09 | — |
-| **通用技术集团国际控股** | **[采购助理岗位(J20914)](https://jinliqiuzhi.com/jobs/1216988.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%87%E8%B4%AD%2F%E8%B4%B8%E6%98%93)** | 北京 | 校招 | 2026-12-16 | — |
 | **小红书** | **[采购实习生（数据分析方向）](https://jinliqiuzhi.com/jobs/1203062.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%87%E8%B4%AD%2F%E8%B4%B8%E6%98%93)** | 上海 | 实习 | 2026-12-10 | — |
 | **海亮集团** | **[贵金属现货交易员](https://jinliqiuzhi.com/jobs/1194497.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E9%87%87%E8%B4%AD%2F%E8%B4%B8%E6%98%93)** | 上海 | 校招 | 2026-12-04 | — |
 | **中国电信来宾分公司** | **[电源维护（来宾）](https://jinliqiuzhi.com/jobs/1198649.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_overseas&utm_content=%E6%9C%8D%E5%8A%A1%E4%B8%9A)** | 来宾 | 校招 | 2026-12-08 | — |
